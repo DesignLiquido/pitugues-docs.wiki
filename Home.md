@@ -2,7 +2,7 @@ Originalmente um dialeto de Égua chamado EguaP, [mas aparentemente abandonado p
 
 Python, assim como Delégua, é uma linguagem de tipagem dinâmica ([Duck Typing](https://en.wikipedia.org/wiki/Duck_typing)), orientada a objetos e de propósito geral. Uma das características é o que chamamos de indentação significativa: a indentação não só deixa o código mais elegante e estruturado, como também é algo que a linguagem força por design para funcionar corretamente. O resultado é uma melhor legibilidade e organização do código.
 
-Possui duas extensões de arquivo válidas para seu desenvolvimento:\
+Possui duas extensões de arquivo válidas para seu desenvolvimento:
 * `.pitugues`
 * `.pitu`
 
