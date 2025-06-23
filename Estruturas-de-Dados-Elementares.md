@@ -224,3 +224,25 @@ Para o caso de textos, a ordenação é feita em ordem alfabética, caractere a 
 `imprima(tamanho(vetor)) # Retorna o comprimento do vetor: 3`\
 `imprima(vetor.tamanho()) # Retorna o comprimento do vetor: 3`
 
+## Nulo
+Estrutura de dados vazia.\
+`var variavel_nula`\
+`imprima(variavel_nula) # Retorna valor: nulo`
+
+Valores nulos também podem ser declarados explicitamente:\
+`var variavel_nula = nulo`\
+`imprima(variavel_nula) # Retorna valor: nulo`
+
+## Comparação de Igualdade
+Para que dois objetos sejam comparados como verdade, devem ser do mesmo tipo e do mesmo valor. Caso os objetos sejam de diferentes tipos, ainda que o valor seja semelhante, a comparação de igualdade resultará no valor falso.\
+Considere os seguintes exemplos:\
+`imprima(1 == 1) # Retorna: verdadeiro`\
+`imprima("1" == "1") # Retorna: verdadeiro`\
+`imprima(nulo == nulo) # Retorna: verdadeiro`
+
+`imprima(1 == 2) # Retorna: falso`\
+`imprima('1' == '2') # Retorna: falso`\
+`imprima(1 == '1') # Retorna: falso`
+
+
+
