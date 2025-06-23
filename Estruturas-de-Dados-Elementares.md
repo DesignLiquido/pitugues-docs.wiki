@@ -170,7 +170,57 @@ O índice usado para acessar um elemento de um vetor pode ser número inteiro ze
 `escreva(v.concatenar([1, 2, 4])) # Resultado do vetor [7, 5, 3, 1, 2, 4]`
 
 #### `empilhar()`
+`var v = []`\
+`v.empilhar(7)`\
+`v.empilhar(5)`\
+`v.empilhar(3)`\
+`imprima(v) # Resultado do vetor [7, 5, 3]`
 
+#### `fatiar()`
+`var v = [1, 2, 3, 4, 5]`\
+`imprima(v.fatiar(2, 4)) # Retorna os valores entre os índices 2 e 4: "[3, 4]"`\
+`imprima(v.fatiar(2)) # Retorna os valore a partir do índice 2: "[3, 4, 5]"`
 
+#### `inclui()`
+`var v = [1, 2, 3]`\
+`imprima(v.inclui(2)) # Retorna o valor lógico 'verdadeiro'`\
+`imprima(v.inclui(4)) # Retorna o valor lógico 'falso'`
 
+#### `inverter()`
+`var v = [1, 2, 3]`\
+`imprima(v.inverter()) # Retorna os valores invertidos: [3, 2, 1]`
+
+#### `juntar()`
+`var v = [1, 2, 3]`\
+`imprima(v.juntar(':'))`
+
+#### `ordenar()`
+A ordenação padrão é ascendente, ou seja, para o caso de números, a ordem fica do menor para o maior.\
+`var v = [4, 2, 12, 5]`\
+`imprima(v.ordenar()) # Resultado: [2, 4, 5, 12]`
+
+Para o caso de textos, a ordenação é feita em ordem alfabética, caractere a caractere.\
+`var v = ["aaa", "a", "aba", "abb", "abc"]`\
+`imprima(v.ordenar()) # Resultado: ["a", "aaa", "aba", "abb", "abc"]`
+
+#### `remover(elemento)`
+`var vetor = [1, 2, 3]`\
+`imprima(vetor.remover(2)) # Retorna [1, 3]`
+
+#### `removerPrimeiro()`
+`var vetor = [1, 2, 3]`\
+`imprima(vetor.removerPrimeiro()) # Retorna o valor: 1`
+
+#### `removerUltimo()`
+`var vetor = [1, 2, 3]`\
+`imprima(vetor.removerUltimo()) # Retorna o valor: 3`
+
+#### `soma()`
+`var vetor = [1, 2, 3]`\
+`imprima(vetor.somar()) # Resultado da soma: 6`
+
+#### `tamanho()`
+`var vetor = [1, 2, 3]`\
+`imprima(tamanho(vetor)) # Retorna o comprimento do vetor: 3`\
+`imprima(vetor.tamanho()) # Retorna o comprimento do vetor: 3`
 
