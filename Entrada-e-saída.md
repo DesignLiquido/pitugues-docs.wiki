@@ -22,3 +22,18 @@ Demonstração do métdo no Visual Studio Code:
 
 
 ![Captura de tela 2025-06-24 094503](https://github.com/user-attachments/assets/8a26b024-3eb9-4a6f-8e33-3994738522d5)
+
+
+### Interpolação
+Ambos métodos suportam interpolação de texto:\
+#### `escreva()` ou `imprima()`
+```
+var comidaFavorita = 'strogonoff'
+escreva("Minha comida favorita é ${comidaFavorita}")
+```
+
+#### `leia()`
+```
+var entrada = leia("Informe um texto: ")
+imprima("Você informou: "+ entrada) # Retorna o valor inserido
+```
