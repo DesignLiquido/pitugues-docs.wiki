@@ -34,3 +34,23 @@ Transforma valores quaisquer, seja qual for o tipo deles, em texto.\
 `imprima(10 + texto(numero_para_texto)) # Concatena os valores. Resultado: 1010`
 
 # Funções para vetores
+
+### `ordenar`
+Fornece a função ordenar() para realizar a ordenação dos valores em ordem crescente. Esta função só aceita vetores.\
+`var vetor_nomes = ["Lucas", "Heictor", "Julio", "Brennus", "Arleson"]`\
+`imprima(ordenar(vetor_nomes)) # Saída: Arleson, Brennus, Heictor, Julio, Lucas
+` 
+`var vetor_numeros = [1, 2, 6, 7, 3, 4]`\
+`imprima(ordenar(vetor_numeros)) Saída: 1, 2, 3, 4, 6, 7`
+
+
+### `tamanho`
+Retorna o número de elementos que compõem um vetor.\
+`var vetor = [1, 2, 3]`\
+`imprima(tamanho(vetor)) # Retorna o comprimento do vetor: 3`
+
+`var palavra = "pitugues"`\
+`imprima(palavra.tamanho()) # Retorna o comprimento do texto: 8`
+
+
+
