@@ -1,0 +1,38 @@
+# Se – Senão se – Senão
+
+Pituguês fornece instruções se, senão se e senão para um fluxo condicional.
+
+```
+se '1' == '1':
+    imprima(verdadeiro)
+```
+
+Instruções `senão se` e `senão `são opcionais e devem ser anexadas a uma instrução `se`. Cada declaração é seguida por um bloco de escopo que é executado de acordo com a condição da declaração.
+
+O bloco de escopo de uma instrução `se` é executado se a condição for avaliada como verdadeira. Caso contrário, quaisquer instruções `senão se` anexadas serão avaliadas na ordem fornecida e, se qualquer uma dessas condições for avaliada como verdadeira, seus blocos de escopo serão executados.
+
+Se a instrução `se` não for executada e nenhuma instrução `senão se` também não for, o bloco `senão` será executado, se fornecido.
+
+```
+var num = 2
+
+se num == 1:
+    imprima('O número é 1')
+senao se num == 2:
+    imprima('O número é 2') # Retornará este resultado
+senao:
+    imprima('Sem valor correspondente') 
+```
+
+Caso a variável `num` seja atribuída a um valor não contemplado nas condicionais, será retornado o bloco `senao`:
+```
+var num = 3
+
+se num == 1:
+    imprima('O número é 1')
+senao se num == 2:
+    imprima('O número é 2')
+senao:
+    imprima('Sem valor correspondente') # Retornará este resultado
+```
+
