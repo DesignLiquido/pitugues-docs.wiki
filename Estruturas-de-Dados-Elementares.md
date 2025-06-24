@@ -203,6 +203,16 @@ Para o caso de textos, a ordenação é feita em ordem alfabética, caractere a 
 `var v = ["aaa", "a", "aba", "abb", "abc"]`\
 `imprima(v.ordenar()) # Resultado: ["a", "aaa", "aba", "abb", "abc"]`
 
+`ordenar()` também aceita um argumento que descreve como a ordenação deve ser feita, através de uma função que retorna inteiros. O algoritmo é a ordenação bolha. Se o inteiro for maior que zero, os elementos devem ser trocados de lugar.\
+`var numeros = [4, 2, 12, 8]`\
+`numeros.ordenar(`\
+    `funcao(a, b):`\
+        `retorna b - a;`\
+`)`
+
+`imprima(numeros) # Resultado: [12, 8, 4, 2]`
+
+
 #### `remover(elemento)`
 `var vetor = [1, 2, 3]`\
 `imprima(vetor.remover(2)) # Retorna [1, 3]`
