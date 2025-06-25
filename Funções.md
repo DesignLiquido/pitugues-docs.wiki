@@ -31,6 +31,25 @@ funcao funcao_com_retorno():
 var retorno_da_funcao = funcao_com_retorno()  # Atribuímos a função a uma variável
 imprima(retorno_da_funcao)                    # Retornamos a variável em uma função imprima/escreva e será exibido o texto inserido no retorna
 ``` 
+O `retorna` também pode ser usado para interrupção de execução:
+```
+função retorna_causando_interrupção():
+    imprima('O primeiro comando é executado')
+    retorna
+    imprima('Segundo comando não é executado')
+```
+Ao atribuirmos a função a uma variável teremos:
+```
+var teste = retorna_causando_interrupção()
+```
+Retornará:
+```
+'O primeiro comando é executado'
+```
+Ao chamarmos a variável em um métdo `imprima/ecreva`:
+```
+imprima(teste) # Será retonado 'nulo'
+```
 
 ## Função sem retorno
 Funções que não devolvem valores, podemos apenas invocá-las:
