@@ -45,8 +45,8 @@ Exemplo 1:
 escolha 1:
     caso "1":
         imprima('Opção 1')
-    caso 1:
-        imprima('Opção 2') # Executará este bloco
+    caso 1: # Executará este bloco
+        imprima('Opção 2') 
     padrao:
         imprima('Sem opção correspondente')
 ```
@@ -58,6 +58,7 @@ escolha 2:
         imprima('Opção 1')
     caso 1:
         imprima('Opção 2') 
-    padrao:
-        imprima('Sem opção correspondente') # Executará este bloco
+    padrao: # Executará este bloco
+        imprima('Sem opção correspondente') 
+        imprima('Cada bloco pode conter mais de uma instrução')
 ```
