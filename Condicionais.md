@@ -36,3 +36,28 @@ senao:
     imprima('Sem valor correspondente') # Retornará este resultado
 ```
 
+# `escolha` e `caso`
+As instruções `escolha` e `caso` são uma alternativa mais concisa quando compara-se com "`se, senao se, senao`", permitindo encadear várias instruções condicionais para comparações através de apenas uma variável. A sintaxe requer um valor (que é comparado a cada caso), blocos de `caso` e um bloco `padrao`, que é opcional. No início da escolha, o valor é avaliado e comparado ao valor de cada expressão `caso`. Se os valores foram iguais, o bloco de escopo do caso em questão é executado.
+
+Exemplo 1:
+
+```
+escolha 1:
+    caso "1":
+        imprima('Opção 1')
+    caso 1:
+        imprima('Opção 2') # Executará este bloco
+    padrao:
+        imprima('Sem opção correspondente')
+```
+
+Exemplo 2:
+```
+escolha 2:
+    caso "1":
+        imprima('Opção 1')
+    caso 1:
+        imprima('Opção 2') 
+    padrao:
+        imprima('Sem opção correspondente') # Executará este bloco
+```
