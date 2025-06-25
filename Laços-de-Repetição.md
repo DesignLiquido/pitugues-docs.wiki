@@ -46,7 +46,20 @@ enquanto verdadeiro:
     se contador >= 10:
         pausa               # Interromperá a execução quando o valor do contador chegar ao número 9
 ```
-Ou em um `para`:
+Ou seja:
+```
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+```
+Exemplo em um `para`:
 ```
 para var i = 0; i < 5; i = i + 1:
     se i == 3:
