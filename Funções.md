@@ -59,3 +59,22 @@ funcao funcao_sem_retorno():
 
 funcao_sem_retorno()                           # Basta invocar a função para executá-la
 ```
+
+## Recursividade
+Também pode ser usada quantas vezes for necessário dentro de uma função. Por exemplo, uma implementação do cálculo da [sequência de Fibonacci](https://pt.wikipedia.org/wiki/Sequ%C3%AAncia_de_Fibonacci) pode ser implementada da seguinte forma:
+```
+funcao fibocacci(n):
+    se n == 0:
+        retorna 0
+
+    se n == 1:
+        retorna 1
+    
+    var n1 = n - 1
+    var n2 = n - 2
+    var f1 = fibocacci(n1)
+    var f2 = fibocacci(n2)
+    retorna f1 + f2
+
+imprima(fibocacci(6))   # Retornará o valor 8
+```
