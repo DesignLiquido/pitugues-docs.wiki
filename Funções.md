@@ -1,0 +1,42 @@
+Funções são blocos de código que podem ou não devolver um valor ao final de sua execução.
+# Funções com nome
+Funções com nome podem ser declaradas usando a palavra-chave `funcao `(ou `função`), seguida de um nome de função, uma lista de argumentos dentro de parênteses, sendo cada elemento separado por vírgula, e, por fim, um bloco de escopo aninhado e indentado no corpo da função após `:`.
+
+## Argumentos e parâmetros 
+Argumentos são variáveis ou constantes, obrigatórias ou opcionais, que são passadas na chamada da função. A passagem é por valor, ou seja, os valores dessas variáveis ou constantes são copiadas para o escopo da função. Variáveis ou constantes copiadas a partir de argumentos são chamadas de parâmetros.
+
+```
+função cumprimentar(nome):   # Declaração nomeada da função com parâmetro a receber
+    imprima("Olá, ${nome}")  # Interpolação de texto com o parâmetro
+
+cumprimentar("Meu Nome")     # Invocação da função com o argumento a ser utilizado pelo parâmetro
+```
+Deve retornar:
+```
+"Olá, Meu Nome"
+```
+
+### Mais de um parâmetro
+O tipo do parâmetro é inferido pela linguagem:
+```
+função somar(a, b, c):
+    imprima(a + b + c)
+```
+## Função com retorno
+São funções que podem devolver valores, como no exemplo abaixo:
+```
+funcao funcao_com_retorno():
+    retorna "Este é o retorno da função!"
+
+var retorno_da_funcao = funcao_com_retorno()  # Atribuímos a função a uma variável
+imprima(retorno_da_funcao)                    # Retornamos a variável em uma função imprima/escreva e será exibido o texto inserido no retorna
+``` 
+
+## Função sem retorno
+Funções que não devolvem valores, podemos apenas invocá-las:
+```
+funcao funcao_sem_retorno():
+    imprima("Este é o resultado da função sem retorno!")
+
+funcao_sem_retorno()                           # Basta invocar a função para executá-la
+```
