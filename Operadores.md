@@ -18,3 +18,17 @@ imprima(10 * 3) # Retorna o valor 30
 imprima(10.5 * 3) # Retorna o valor 30.5
 ```
 ## Divisão
+```
+imprima(100 / 5) # Retorna o valor 20
+imprima(100.5 / 5) # Retorna o valor 20.1
+```
+## Resto da divisão (módulo)
+```
+imprima(25 % 4)  # Retorna o valor 1
+imprima(25.5 % 4)  # Retorna o valor 1.5
+```
+# Exponenciação (potência)
+```
+imprima(2 ** 5)  # Retorna o valor 32
+imprima(2.5 ** 5)  # Retorna o valor 97.65625
+```
