@@ -46,3 +46,16 @@ enquanto verdadeiro:
     se contador >= 10:
         pausa               # Interromperá a execução quando o valor do contador chegar ao número 9
 ```
+Ou em um `para`:
+```
+para var i = 0; i < 5; i = i + 1:
+    se i == 3:
+        sustar
+    imprima(i)
+```
+Teremos o retorno:
+```
+0
+1
+2
+```
