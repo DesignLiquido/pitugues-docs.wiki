@@ -3,10 +3,10 @@ As declarações enquanto no Pituguês operam de maneira semelhante à maioria d
 
 O exemplo a seguir irá retornar o valor da variável, depois será incrementada, verificará se a condoção é atendida e irá retornar o novo valor variável entre as posições 0 e 3:
 ```
-var num = 0
-enquanto num < 3:
-    imprima(num) # Retorna seu valor atual: 0, 1, 2
-    num = num + 1 # Incrementa o valor da variável
+var contador = 0
+enquanto contador < 3:
+    imprima(contador) # Retorna seu valor atual: 0, 1, 2
+    contador = contador + 1 # Incrementa o valor da variável
 ```
 
 # Fazer ... enquanto
@@ -14,11 +14,11 @@ A instrução `fazer ... enquanto` atua de maneira semelhante à maioria de outr
 Diferente da instrução `enquanto`, o teste da condição para decidir se o bloco de escopo continua a executar é feito após cada execução do bloco de escopo, o que significa que é garantido que o bloco de escopo execute pelo menos uma vez.\
 Neste exemplo a variável será retornada, incrementada e, por última, será verificada se seu valor atual está entre 0 e 3 para depois retornar o novo valor:
 ```
-var num = 0
+var contador = 0
 fazer:
-    imprima(num)
-    num = num + 1
-enquanto num < 3
+    imprima(contador)
+    contador = contador + 1
+enquanto contador < 3
 ```
 
 # Para
@@ -33,4 +33,16 @@ Por último, a etapa a ser executada após o bloco de escopo durante cada laço 
 ```
 para var i = 0; i <= 10; i = i + 1:
     imprima(i)                         # Retornará os valores de 0 a 10.
+```
+
+# Interrupção de execução em laços de repetição
+## `sustar` ou `pausa`
+Para todos os blocos de escopo de laços de repetição (ou seja, instruções `enquanto`, `fazer` e `para`), é possível a interrupção da execução do bloco de escopo por meio da palavra reservada `sustar` ou `pausa`. Por exemplo:
+```
+var contador = 0
+enquanto verdadeiro:
+    escreva(contador)
+    contador = contador + 1
+    se contador >= 10:
+        pausa               # Interromperá a execução quando o valor do contador chegar ao número 9
 ```
