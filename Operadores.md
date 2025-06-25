@@ -27,7 +27,7 @@ imprima(100.5 / 5) # Retorna o valor 20.1
 imprima(25 % 4)  # Retorna o valor 1
 imprima(25.5 % 4)  # Retorna o valor 1.5
 ```
-# Exponenciação (potência)
+## Exponenciação (potência)
 ```
 imprima(2 ** 5)  # Retorna o valor 32
 imprima(2.5 ** 5)  # Retorna o valor 97.65625
