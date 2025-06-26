@@ -110,3 +110,15 @@ imprima(1 <= 1) # Retorna verdadeiro
 imprima(1 <= 2) # Retorna verdadeiro
 imprima(2 <= 1) # Retorna falso
 ```
+# Avaliação de verdade em variáveis não lógicas
+Todos os tipos de dados, exceto nulos e falsos, possuem valor lógico verdadeiro.
+```
+1           # verdadeiro
+verdadeiro  # verdadeiro
+[]          # verdadeiro
+
+1 == '1'    # falso (tipos diferentes)
+nulo        # falso
+falso       # falso
+```
+
