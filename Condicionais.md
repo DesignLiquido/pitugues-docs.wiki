@@ -25,7 +25,8 @@ senao: # `senão` e `senao` são igualmente aceitos
 ```
 
 Caso a variável `num` seja atribuída a um valor não contemplado nas condicionais, será retornado o bloco `senão`:
-```
+
+```python
 var num = 3
 
 se num == 1:
@@ -41,7 +42,7 @@ As instruções `escolha` e `caso` são uma alternativa mais concisa quando comp
 
 Exemplo 1:
 
-```
+```python
 escolha 1:
     caso "1":
         imprima('Opção 1')
@@ -52,7 +53,8 @@ escolha 1:
 ```
 
 Exemplo 2:
-```
+
+```python
 escolha 2:
     caso "1":
         imprima('Opção 1')
