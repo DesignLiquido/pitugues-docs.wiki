@@ -73,6 +73,40 @@ imprima(falso ou falso) # Retorna: falso
 
 # Operadores de comparação
 Operadores de comparação retornam sempre verdadeiro ou falso. Se os tipos de operandos são diferentes, para alguns operadores, Pituguês tenta resolver a comparação. Para outros, emite erro.\
+São operadores tolerantes com operandos de tipos diferentes:
+* `==` – Igual a;
 
-
-
+Os operadores a seguir não são tolerantes com operandos de tipos diferentes e requerem que ambos os operandos sejam números:
+* `>=` – Maior ou igual que;
+* `<=` – Menor ou igual que;
+* `> `– Maior que;
+* `<` – Menor que.
+## Igual a
+```
+imprima(1 == 1) # Retorna verdadeiro
+imprima(1 ==2) # Retorna falso
+```
+## Maior que
+```
+imprima(1 > 1) Retorna falso
+imprima(1 > 2) Retorna falso
+imprima(2 > 1) Retorna verdadeiro
+```
+## Maior ou igual que
+```
+imprima(1 >= 1) # Retorna verdadeiro
+imprima(2 >= 1) # Retorna verdadeiro
+imprima(1 >= 2) # Retorna falso
+```
+## Menor que
+```
+imprima(1 < 1) # Retorna falso
+imprima(1 < 2) # Retorna verdadeiro
+imprima(2 < 1) # Retorna falso
+```
+## Menor ou igual que
+```
+imprima(1 <= 1) # Retorna verdadeiro
+imprima(1 <= 2) # Retorna verdadeiro
+imprima(2 <= 1) # Retorna falso
+```
