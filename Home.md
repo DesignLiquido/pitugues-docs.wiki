@@ -10,8 +10,10 @@ As diferenças fundamentais entre Delégua e Pituguês são:
 
 * Abertura de escopo: em Delégua, são utilizadas chaves para abertura e fechamento de escopo. Em Pituguês, a abertura de escopo é feita pelo sinal de dois-pontos e não há um símbolo de fechamento de escopo: ele é finalizado quando a indentação muda. Por exemplo:
 
-`var a = 1`\
-`se a > 0:`\
-    `escreva('variável `a` é maior que zero. Incrementando...')`\
-    `a = 10`\
-`escreva(a)`
+```python
+var a = 1
+se a > 0:
+    escreva('variável `a` é maior que zero. Incrementando...')
+    a = 10
+escreva(a)
+```
