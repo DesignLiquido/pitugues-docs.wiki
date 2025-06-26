@@ -131,3 +131,25 @@ imprima('b' em ['a']) # Retorna falso
 imprima('b' em ['b']) # Retorna verdadeiro
 imprima('b' em 'abc') # Retorna verdadeiro
 ```
+
+# Operadores bit a bit
+Esses operadores só podem ser usados com números inteiros. Caso números reais (de ponto flutuante) sejam usados, serão convertidos para números inteiros, arredondando a parte decimal sempre para baixo. O retorno de cada uma dessas operações é sempre um número inteiro.
+## "&" bit a bit (and) – "E"
+```
+imprima(8 & 2) # 1000 & 0010 = 0000, retorna 0
+imprima(12 & 4) # 1100 & 0100 = 0100, retorna 4
+imprima(77 & 13) # 1001101 & 0001101 = 0001101, retorna 13
+```
+## "|" bit a bit (or) – "Ou"
+```
+imprima(8 | 1) # 1000 | 0001 = 1001, retorna 9
+imprima(12 | 2) # 1010 | 0010 = 1010, retorna 12
+```
+## "^" bit a bit (xor) – "Ou exclusivo" 
+```
+imprima(8 ^ 1) # 1000 ^ 0001 = 1001, retorna 9
+imprima(15 ^ 0) # 1111 ^ 0000 = 1111, retorna 15
+imprima(15 ^ 2) # 1111 ^ 0010 = 1101, retorna 13
+```
+
+
