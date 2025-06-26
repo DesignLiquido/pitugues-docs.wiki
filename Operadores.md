@@ -6,6 +6,17 @@
 * `+` - Adição
 * `-` - Subtração
 * `%` - Resto da divisão (módulo)
+* `&` – "E" bit a bit;
+* `^` – "Ou exclusivo" bit a bit (xor);
+* `|` – "Ou" bit a bit;
+* `>=` – Maior ou igual que;
+* `<=` – Menor ou igual que;
+* `>` – Maior que;
+* `<` – Menor que;
+* `==` – Igual a;
+* `em` – em;
+* `e` – "E" lógico;
+* `ou` – "Ou" lógico.
 
 # Operador de atribuição
 Usado para atribuir valores a variáveis. É representado pelo símbolo `=`.\
