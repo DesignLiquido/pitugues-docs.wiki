@@ -71,5 +71,8 @@ imprima(verdadeiro ou verdadeiro) # Retorna: verdadeiro
 imprima(falso ou falso) # Retorna: falso
 ```
 
+# Operadores de comparação
+Operadores de comparação retornam sempre verdadeiro ou falso. Se os tipos de operandos são diferentes, para alguns operadores, Pituguês tenta resolver a comparação. Para outros, emite erro.\
+
 
 
