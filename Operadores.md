@@ -56,3 +56,20 @@ imprima(25.5 % 4)  # Retorna o valor 1.5
 imprima(2 ** 5)  # Retorna o valor 32
 imprima(2.5 ** 5)  # Retorna o valor 97.65625
 ```
+
+# Operadores lógicos
+Pituguês inclui as seguintes palavras-chave para operações lógicas:
+* `e` – Retorna `verdadeiro` se ambos os valores são verdadeiros. Caso contrário, retorna `falso`.
+* `ou` – Retorna `verdadeiro` se um dos valores for verdadeiro. Caso contrário, retorna `falso`.
+```
+imprima(verdadeiro e falso) # Retorna: falso
+imprima(verdadeiro e verdadeiro) # Retorna: verdadeiro
+imprima(falso e falso) # Retorna: falso
+
+imprima(verdadeiro ou falso) # Retorna: verdadeiro
+imprima(verdadeiro ou verdadeiro) # Retorna: verdadeiro
+imprima(falso ou falso) # Retorna: falso
+```
+
+
+
