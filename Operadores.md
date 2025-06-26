@@ -122,3 +122,12 @@ nulo        # falso
 falso       # falso
 ```
 
+# Operadores de pertenciamento
+Pituguês implementa o operador em, que funciona da seguinte forma:
+* Retorna `verdadeiro` se o valor da esquerda estiver incluído no valor da direita, caso o valor da direita seja um vetor. Caso contrário, retorna falso.
+  * Por definição, variáveis e literais de texto são vetores.
+```
+imprima('b' em ['a']) # Retorna falso
+imprima('b' em ['b']) # Retorna verdadeiro
+imprima('b' em 'abc') # Retorna verdadeiro
+```
