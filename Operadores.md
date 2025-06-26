@@ -1,3 +1,27 @@
+# Lista de operadores:
+* `=` - Atribuição
+* `**` - Exponenciação
+* `*` - Multiplicação
+* `/` - Divisão
+* `+` - Adição
+* `-` - Subtração
+* `%` - Resto da divisão (módulo)
+
+# Operador de atribuição
+Usado para atribuir valores a variáveis. É representado pelo símbolo `=`.\
+Os operandos do lado esquerdo precisam ser variáveis. Os operandos do lado direito podem ser literais, variáveis, chamadas de função, operações matemáticas, etc.
+
+```
+var numero
+imprima(numero) # Exibe o valor "nulo"
+numero = 1
+imprima(numero) # Exibe o valor 1
+```
+Para atribuir múltiplos valores na mesma linha, separe os valores por vírgula.
+```
+var a, b, c = 1, "valor texto", leia("Insira uma entrada: ")
+```
+
 # Operadores matemáticos
 Também chamados de operadores aritméticos, implementam as operações básicas da matemática.
 
