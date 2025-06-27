@@ -18,9 +18,26 @@ Deve retornar:
 
 ### Mais de um parâmetro
 O tipo do parâmetro é inferido pela linguagem:
+* Exemplo de cálculo passando vários parêmtros:
 ```
-função somar(a, b, c):
+função somar_com_varios_parametros(a, b, c):
     imprima(a + b + c)
+
+somar_com_varios_parametros(1, 1, 1) # Retorna o valor 3
+```
+* Exemplo de concatenação e interpolação passando vários parêmtros:
+```
+função concatenar_com_varios_parametros(t1, t2, t3):
+    imprima(t1 + t2 + 'o ${t3}')
+
+concatenar_com_varios_parametros('Você está ', 'aprendendo ', 'Pituguês!') # Retornará: "Você está aprendendo o Pituguês!"
+```
+* Exemplo com parâmetros de difentes tipos
+```
+função parametros_em_texto_e_numero(nome, ano_atual, ano_de_nascimento): 
+    imprima('Sou ${nome} e tenho ' + (ano_atual - ano_de_nascimento) + ' anos')
+
+parametros_em_texto_e_numero('Pituguês', 2025, 2020) # Retornará: "Sou Pituguês e tenho 5 anos"
 ```
 ## Função com retorno
 São funções que podem devolver valores, como no exemplo abaixo:
