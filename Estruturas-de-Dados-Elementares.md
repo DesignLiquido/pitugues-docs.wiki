@@ -1,23 +1,29 @@
 # Variáveis
-Variáveis podem ter seus valores alterados a qualquer momento do código e, assim como a Python, o Pituguês possui inferência de tipo.\
+Variáveis podem ter seus valores alterados a qualquer momento do código e, assim como a Python, o Pituguês possui inferência de tipo.
+
 Declaração de variável:
-```
+
+```python
 var a = "1
 a = "2"
 imprima(a); # Escreve 2 na saída
 ```
 
 # Constantes
-Constantes também armazenam um valor em memória, mas este valor não pode ser modificado até a finalização da execução.\
-São declaradas com constante, fixo ou simplesmente const.
-```
+Constantes também armazenam um valor em memória, mas este valor não pode ser modificado até a finalização da execução.
+
+São declaradas com `constante`, `fixo` ou simplesmente `const`.
+
+```python
 const a = "1"
 a = "2" # Erro
 ```
 
 # Atribuição múltipla
+
 Pituguês suporta atribuição múltipla de variáveis, ou seja, várias variáveis podem ser declaradas na mesma linha:
-```
+
+```python
 const g, h, i = 10, "Olá Mundo", 15
 imprima(g, h, i); # Escreve na saída -> 10 Olá Mundo 15
 ```
@@ -25,10 +31,13 @@ imprima(g, h, i); # Escreve na saída -> 10 Olá Mundo 15
 A quantidade de identificadores a esquerda tem que ser igual a quantidade de valores à direita, caso contrário é gerado erro na declaração das variáveis.
 
 # Literais
+
 Literais são todas e quaisquer construções que representam valores fixos no código. Por exemplo, números e textos são literais. Há outros exemplos, como vetores e dicionários, mencionados em suas respectivas seções.
 
 # Tipos de dados
+
 Pituguês trabalha com os seguintes tipos de dados:
+
 * Texto
 * Número
 * Nulo
@@ -37,13 +46,15 @@ Pituguês trabalha com os seguintes tipos de dados:
 
 ## Texto 
 Variáveis do tipo texto são expressas com `" "` ou `' '`.
-```
+
+```python
 var texto = "abc"
 var texto2 = 'abc'
 ```
 
 Por definição, variáveis e literais do tipo texto são vetores, ou seja, podem ter seus elementos acessados por um índice, que pode ser positivo ou negativo. Se positivo, a busca pelo valor é feita da esquerda para a direita (do primeiro elemento até o último). Se negativo, a busca é feita da direita para a esquerda (do último elemento até o primeiro):
-```
+
+```python
 escreva("abc"[0]) # a
 escreva(texto[-1]) # c
 ```
@@ -51,76 +62,101 @@ escreva(texto[-1]) # c
 Caso a posição não exista, a linguagem devolverá um erro de execução.
 
 ## Interpolação de texto 
-Pituguês suporta interpolação de texto, ou seja, quando um texto possui em seu conteúdo algo como ${minha_variavel}, e se minha_variável foi definida anteriormente, o novo texto terá o valor de `minha_variavel`.\
+
+Pituguês suporta interpolação de texto, ou seja, quando um texto possui em seu conteúdo algo como `${minha_variavel}`, e se minha_variável foi definida anteriormente, o novo texto terá o valor de `minha_variavel`.
+
 Exemplo:
-```
+
+```python
 var minha_variavel = "Strogonoff"
 imprima("Eu gosto de ${minha_variavel}") # Escreverá "Eu gosto de Strogonoff"
 ```
 
 ## Métodos de texto
+
 Todos os métodos de texto podem ser acessados colocando um ponto ao final da variável, constante ou literal de texto.
 
 #### `aparar()`
-```
+
+```python
 var t = "   meu texto com espaços no início e no fim       "`
 imprima("|" + t.aparar() + "|") # "|meu texto com espaços no início e no fim|"
 ```
+
 #### `apararFim()`
-```
+
+```python
 var t = "   meu texto com espaços no início e no fim       "
 imprima("|" + t.apararFim() + "|") # "|   meu texto com espaços no início e no fim|"
 ```
+
 #### `apararInicio()`
-```
+
+```python
 var t = "   meu texto com espaços no início e no fim       "
 imprima("|" + t.apararInicio() + "|") # "|meu texto com espaços no início e no fim       |"
 ```
+
 #### `concatenar()`
-```
+
+```python
 var t1 = "um"
 var t2 = "dois três"
 imprima(t1.concatenar(t2)) # "umdois três"
 ```
+
 #### `dividir()`
-```
+
+```python
 var t = "um dois três"
 imprima(t.dividir(' ')) # ['um','dois','três']
 ```
 
 #### `fatiar()`
-```
+
+```python
 var t = "Um dois três quatro"
 imprima(t.fatiar(3, 7)) # "dois"
 imprima(t.fatiar(8, 12)) # "três"
 imprima(t.fatiar(8)) # "três quatro", ou seja, seleciona tudo da posição 8 até o final do texto.
 ```
+
 #### `inclui()`
-```
+
+```python
 var t = "um dois três"
 imprima(t.inclui("dois")) # verdadeiro
 imprima(t.inclui("quatro")) # falso`
 ```
+
 #### `maiusculo()`
-```
+
+```python
 var t = "tudo em minúsculo"
 imprima(t.maiusculo()) # Imprimirá "TUDO EM MINÚSCULO"
 ```
+
 #### `minusculo()`
-```
+
+```python
 var t = "TUDO EM MAIÚSCULO"
 imprima(t.minusculo()) # Imprimirá "tudo em maiúsculo"
 ```
+
 #### `substituir()`
-```
+
+```python
 var t = "Eu gosto de caju"
 imprima(t.substituir("caju", "graviola")) # Resultado será "Eu gosto de graviola"
 ```
+
 #### `subtexto()`
-```
+
+```python
 var t = "Eu gosto de caju e de graviola"
 imprima(t.subtexto(3, 16)) # Resultado será "gosto de caju"
 ```
+
 ## Número
 Números são inteiros ou de ponto flutuante (com parte decimal). Por padrão, todos os números são armazenados como ponto flutuante.
 ```
