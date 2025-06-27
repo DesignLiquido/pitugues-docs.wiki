@@ -158,36 +158,50 @@ imprima(t.subtexto(3, 16)) # Resultado será "gosto de caju"
 ```
 
 ## Número
+
 Números são inteiros ou de ponto flutuante (com parte decimal). Por padrão, todos os números são armazenados como ponto flutuante.
-```
+
+```python
 var numeroInteiro = 3
 var numeroFlutuante = 8.5
 ```
+
 Normalmente, números carregam o tipo `número`, mas podem carregar também o tipo `inteiro `quando convertidos explicitamente para inteiro. O tipo `inteiro `é um subtipo de `número`.
 
 ### Métodos de número
 
 #### `arredondarParaBaixo()`
-```
+
+```python
 var valor = 5.7
 imprima(valor.arredondarParaBaixo()) # 5
 ```
+
 #### `arredondarParaCima()`
-```
+
+```python
 var valor = 2.5
 imprima(valor.arredondarParaCima()) # 3
 ```
+
 ## Lógico
+
 Tipo de variável que pode conter apenas dois valores: `verdadeiro `ou `falso`.
-```
+
+```python
 var variavel1 = verdadeiro
 var variavel0 = falso
 ```
+
 ## Vetor
-Vetores são variáveis com capacidade de armazenar 0 ou mais valores. São úteis em ocasiões em que é necessário executar uma lógica com múltiplos valores.\
-A declaração de um vetor é semelhante a uma variável simples, com a diferença de que um número de valores deve ser informado entre colchetes, após o nome da variável.\
+
+Vetores são variáveis com capacidade de armazenar 0 ou mais valores. São úteis em ocasiões em que é necessário executar uma lógica com múltiplos valores.
+
+A declaração de um vetor é semelhante a uma variável simples, com a diferença de que um número de valores deve ser informado entre colchetes, após o nome da variável.
+
 Vetores são declarados com `[]` e seus elementos são separados por `,`.
-```
+
+```python
 var vetor = [1, "2"]
 var vetorVazio = []
 
@@ -195,30 +209,38 @@ imprima(vetorVazio) # Retorna o par de colchetes vazio
 imprima([1, "2"][0]) # Retorna 1
 imprima(vetor[2]) # Sem retorno e não interrompe a execução do código
 ```
+
 Vetores podem ter valores de diferentes tipos e aumentam de tamanho dinamicamente, se necessário:
-```
+
+```python
 var vetor = [1, "2"]
 vetor[2] = 3
 imprima(vetor) # Retorna [1, '2', 3]
 ```
+
 Caso uma nova posição no vetor seja maior que o tamanho, todas as posições entre o último elemento anterior e o novo último elemento são preenchidas com `null`:
-```
+
+```python
 var vetor = [1, "2"]
 vetor[3] = 3`
 escreva(vetor) # retorna [1, '2', null, 3]
 ```
 
 O índice usado para acessar um elemento de um vetor pode ser número inteiro zero, positivo ou negativo. Se for zero ou positivo, a posição a ser acessada conta a partir do primeiro elemento do vetor. Caso seja negativo, a posição a ser acessada conta a partir do último elemento do vetor.
-```
+
+```python
 var texto = "abc"`
 var texto2 = 'abc'
 
 imprima("abc"[0]) # Retorna a
 imprima(texto[-1]) # Retorna c
 ```
+
 ### Métodos de vetor
+
 #### `adicionar()`
-```
+
+```python
 var v = []
 v.adicionar(7)
 v.adicionar(5)
@@ -227,55 +249,71 @@ imprima(v) # Adiciona ao vetor os valores: [7, 5, 3]
 ```
 
 #### `concatenar()`
-```
+
+```python
 var v = [7, 5, 3]
 escreva(v.concatenar([1, 2, 4])) # Resultado do vetor [7, 5, 3, 1, 2, 4]
 ```
+
 #### `empilhar()`
-```
+
+```python
 var v = []
 v.empilhar(7)
 v.empilhar(5)
 v.empilhar(3)
 imprima(v) # Resultado do vetor [7, 5, 3]
 ```
+
 #### `fatiar()`
-```
+
+```python
 var v = [1, 2, 3, 4, 5]
 imprima(v.fatiar(2, 4)) # Retorna os valores entre os índices 2 e 4: "[3, 4]"
 imprima(v.fatiar(2)) # Retorna os valore a partir do índice 2: "[3, 4, 5]"
 ```
 
 #### `inclui()`
-```
+
+```python
 var v = [1, 2, 3]
 imprima(v.inclui(2)) # Retorna o valor lógico 'verdadeiro'
 imprima(v.inclui(4)) # Retorna o valor lógico 'falso'
 ```
 
 #### `inverter()`
-```
+
+```python
 var v = [1, 2, 3]
 imprima(v.inverter()) # Retorna os valores invertidos: [3, 2, 1]
 ```
+
 #### `juntar()`
-```
+
+```python
 var v = [1, 2, 3]
 imprima(v.juntar(':'))
 ```
+
 #### `ordenar()`
+
 A ordenação padrão é ascendente, ou seja, para o caso de números, a ordem fica do menor para o maior.
-```
-var v = [4, 2, 12, 5]`\
+
+```python
+var v = [4, 2, 12, 5]
 imprima(v.ordenar()) # Resultado: [2, 4, 5, 12]
 ```
+
 Para o caso de textos, a ordenação é feita em ordem alfabética, caractere a caractere.
-```
+
+```python
 var v = ["aaa", "a", "aba", "abb", "abc"]
 imprima(v.ordenar()) # Resultado: ["a", "aaa", "aba", "abb", "abc"]
 ```
+
 `ordenar()` também aceita um argumento que descreve como a ordenação deve ser feita, através de uma função que retorna inteiros. O algoritmo é a ordenação bolha. Se o inteiro for maior que zero, os elementos devem ser trocados de lugar.
-```
+
+```python
 var numeros = [4, 2, 12, 8]
 numeros.ordenar(
     `funcao(a, b):
@@ -285,46 +323,63 @@ imprima(numeros) # Resultado: [12, 8, 4, 2]
 ```
 
 #### `remover(elemento)`
-```
+
+```python
 var vetor = [1, 2, 3]
 imprima(vetor.remover(2)) # Retorna [1, 3]
 ```
+
 #### `removerPrimeiro()`
-```
+
+```python
 var vetor = [1, 2, 3]
 imprima(vetor.removerPrimeiro()) # Retorna o valor: 1
 ```
+
 #### `removerUltimo()`
-```
+
+```python
 var vetor = [1, 2, 3]
 imprima(vetor.removerUltimo()) # Retorna o valor: 3
 ```
+
 #### `somar()`
-```
+
+```python
 var vetor = [1, 2, 3]
 imprima(vetor.somar()) # Resultado da soma: 6
 ```
+
 #### `tamanho()`
-```
-var vetor = [1, 2, 3]`\
+
+```python
+var vetor = [1, 2, 3]
 imprima(tamanho(vetor)) # Retorna o comprimento do vetor: 3
 imprima(vetor.tamanho()) # Retorna o comprimento do vetor: 3
 ```
+
 ## Nulo
 Estrutura de dados vazia.
+
 ```
-var variavel_nula`\
+var variavel_nula
 imprima(variavel_nula) # Retorna valor: nulo
 ```
+
 Valores nulos também podem ser declarados explicitamente:
-```
+
+```python
 var variavel_nula = nulo
 imprima(variavel_nula) # Retorna valor: nulo
 ```
+
 ## Comparação de Igualdade
-Para que dois objetos sejam comparados como verdade, devem ser do mesmo tipo e do mesmo valor. Caso os objetos sejam de diferentes tipos, ainda que o valor seja semelhante, a comparação de igualdade resultará no valor falso.\
+
+Para que dois objetos sejam comparados como verdade, devem ser do mesmo tipo e do mesmo valor. Caso os objetos sejam de diferentes tipos, ainda que o valor seja semelhante, a comparação de igualdade resultará no valor falso.
+
 Considere os seguintes exemplos:
-```
+
+```python
 imprima(1 == 1) # Retorna: verdadeiro
 imprima("1" == "1") # Retorna: verdadeiro
 imprima(nulo == nulo) # Retorna: verdadeiro
@@ -333,5 +388,3 @@ imprima(1 == 2) # Retorna: falso
 imprima('1' == '2') # Retorna: falso
 imprima(1 == '1') # Retorna: falso
 ```
-
-
