@@ -39,6 +39,14 @@ função parametros_em_texto_e_numero(nome, ano_atual, ano_de_nascimento):
 
 parametros_em_texto_e_numero('Pituguês', 2025, 2020) # Retornará: "Sou Pituguês e tenho 5 anos"
 ```
+* Vetor como parâmetro:
+```
+função vetor_como_argumento(vetor):
+    imprima(vetor)
+
+vetor_como_argumento([1, 2, 3]) #Retornará: [1, 2, 3]
+```
+
 ## Função com retorno
 São funções que podem devolver valores, como no exemplo abaixo:
 ```
