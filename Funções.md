@@ -56,6 +56,18 @@ funcao funcao_com_retorno():
 var retorno_da_funcao = funcao_com_retorno()  # Atribuímos a função a uma variável
 imprima(retorno_da_funcao)                    # Retornamos a variável em uma função imprima/escreva e será exibido o texto inserido no retorna
 ``` 
+
+### Retorno de dado
+Uma função que retorna dados como resultado.
+```
+var multiplicacaoPorDois = funcao(a):
+                                retorna(a * 2)
+
+var resultado = multiplicacaoPorDois(5)
+
+imprima(resultado) # Resultado: 10
+```
+### Interrupção de execução
 O `retorna` também pode ser usado para interrupção de execução:
 ```
 função retorna_causando_interrupção():
