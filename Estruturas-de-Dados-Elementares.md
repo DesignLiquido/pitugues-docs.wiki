@@ -299,7 +299,7 @@ imprima(vetor.removerPrimeiro()) # Retorna o valor: 1
 var vetor = [1, 2, 3]
 imprima(vetor.removerUltimo()) # Retorna o valor: 3
 ```
-#### `soma()`
+#### `somar()`
 ```
 var vetor = [1, 2, 3]
 imprima(vetor.somar()) # Resultado da soma: 6
