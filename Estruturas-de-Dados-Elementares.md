@@ -375,12 +375,14 @@ Dicionários são estruturas que contêm uma chave de identificação única e u
 
 ```python
 var dicionario = {'chave':'valor'}
+```
+
+Chaves podem ser acessadas ou por literais de texto entre colchetes (dicionario['chave']) ou por ponto seguido pelo nome da chave (dicionario.chave).
 
 ```python
-Chaves podem ser acessadas ou por literais de texto entre colchetes (dicionario['chave']) ou por ponto seguido pelo nome da chave (dicionario.chave).
-```
 imprima(dicionario['chave']) # Retorna 'valor'
-```python
+```
+
 É possível alterar o valor referente a uma chave:
 ```python
 dicionario['chave'] = 2
