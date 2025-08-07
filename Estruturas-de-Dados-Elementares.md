@@ -426,7 +426,7 @@ dicionario.remover('chave1')
 imprima(dicionario) # Retorna o dicionário sem a `chave1` e seu referidos valores
 ```
 #### valores()
-Retorna apenas os valores contidos de cada chave do dicionário:
+Retorna apenas os valores contidos em cada chave do dicionário:
 ```python
 var dicionario = {
     'chave1':'valor1', 
