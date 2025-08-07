@@ -295,6 +295,17 @@ imprima(v.inverter()) # Retorna os valores invertidos: [3, 2, 1]
 var v = [1, 2, 3]
 imprima(v.juntar(':'))
 ```
+#### mapear()
+Percorre um vetor executando uma função para cada item desse mesmo vetor.
+
+```python
+var vetor = [1, 2, 3]
+
+var fn = funcao(valor):
+            retorna valor * 2
+
+imprima(mapear(vetor,fn)) # Retorna um vetor com os resultados: [2, 4, 6]
+``` 
 
 #### `ordenar()`
 
@@ -362,22 +373,22 @@ imprima(vetor.tamanho()) # Retorna o comprimento do vetor: 3
 ## Dicionário
 Dicionários são estruturas que contêm uma chave de identificação única e um valor associado a ela: não existem dois elementos distintos em um dicionário com a mesma chave, mas duas chaves diferentes podem ter um mesmo valor. 
 
-```
+```python
 var dicionario = {'chave':'valor'}
 
-```
+```python
 Chaves podem ser acessadas ou por literais de texto entre colchetes (dicionario['chave']) ou por ponto seguido pelo nome da chave (dicionario.chave).
 ```
 imprima(dicionario['chave']) # Retorna 'valor'
-```
+```python
 É possível alterar o valor referente a uma chave:
-```
+```python
 dicionario['chave'] = 2
 ```
 ### Métodos de dicionário
 #### chaves()
 Retorna apenas as chaves existentes no dicionário"
-```
+```python
 var dicionario = {
     'chave1':'valor1', 
     'chave2':'valor2',
@@ -388,7 +399,7 @@ imprima(dicionario.chaves())
 ```
 #### contem() ou contém()
 Verifica a existência de uma chave ao retornar `verdadeiro` ou `falso`
-```
+```python
 var dicionario = {
     'chave1':'valor1', 
     'chave2':'valor2',
@@ -401,7 +412,7 @@ imprima(dicionario.contém('chave4')) # Retorna 'falso'
 
 #### remover()
 Remove a chave indicada:
-```
+```python
 var dicionario = {
     'chave1':'valor1', 
     'chave2':'valor2',
@@ -414,7 +425,7 @@ imprima(dicionario) # Retorna o dicionário sem a `chave1` e seu referidos valor
 ```
 #### valores()
 Retorna apenas os valores contidos de cada chave do dicionário:
-```
+```python
 var dicionario = {
     'chave1':'valor1', 
     'chave2':'valor2',
