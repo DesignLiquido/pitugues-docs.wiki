@@ -43,6 +43,7 @@ Pituguês trabalha com os seguintes tipos de dados:
 * Nulo
 * Lógico, Binário ou Booleano
 * Vetor
+* Dicionário
 
 ## Texto 
 Variáveis do tipo texto são expressas com `" "` ou `' '`.
@@ -356,6 +357,71 @@ imprima(vetor.somar()) # Resultado da soma: 6
 var vetor = [1, 2, 3]
 imprima(tamanho(vetor)) # Retorna o comprimento do vetor: 3
 imprima(vetor.tamanho()) # Retorna o comprimento do vetor: 3
+```
+
+## Dicionário
+Dicionários são estruturas que contêm uma chave de identificação única e um valor associado a ela: não existem dois elementos distintos em um dicionário com a mesma chave, mas duas chaves diferentes podem ter um mesmo valor. 
+
+```
+var dicionario = {'chave':'valor'}
+
+```
+Chaves podem ser acessadas ou por literais de texto entre colchetes (dicionario['chave']) ou por ponto seguido pelo nome da chave (dicionario.chave).
+```
+imprima(dicionario['chave']) # Retorna 'valor'
+```
+É possível alterar o valor referente a uma chave:
+```
+dicionario['chave'] = 2
+```
+### Métodos de dicionário
+#### chaves()
+Retorna apenas as chaves existentes no dicionário"
+```
+var dicionario = {
+    'chave1':'valor1', 
+    'chave2':'valor2',
+    'chave3':'valor3'
+    }
+
+imprima(dicionario.chaves())
+```
+#### contem() ou contém()
+Verifica a existência de uma chave ao retornar `verdadeiro` ou `falso`
+```
+var dicionario = {
+    'chave1':'valor1', 
+    'chave2':'valor2',
+    'chave3':'valor3'
+    }
+
+imprima(dicionario.contem('chave1')) # Retorna 'verdadeiro'
+imprima(dicionario.contém('chave4')) # Retorna 'falso'
+```
+
+#### remover()
+Remove a chave indicada:
+```
+var dicionario = {
+    'chave1':'valor1', 
+    'chave2':'valor2',
+    'chave3':'valor3'
+    }
+
+dicionario.remover('chave1')
+
+imprima(dicionario) # Retorna o dicionário sem a `chave1` e seu referidos valores
+```
+#### valores()
+Retorna apenas os valores contidos de cada chave do dicionário:
+```
+var dicionario = {
+    'chave1':'valor1', 
+    'chave2':'valor2',
+    'chave3':'valor3'
+    }
+
+imprima(dicionario.valores())
 ```
 
 ## Nulo
