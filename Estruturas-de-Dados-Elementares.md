@@ -440,7 +440,7 @@ imprima(dicionario.valores())
 ## Nulo
 Estrutura de dados vazia.
 
-```
+```python
 var variavel_nula
 imprima(variavel_nula) # Retorna valor: nulo
 ```
