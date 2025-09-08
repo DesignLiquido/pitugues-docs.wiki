@@ -36,10 +36,20 @@ O inicializador é a primeira instrução executada no comando `para`, como no e
 Logo após, é executada a condição que decide se o bloco de escopo continua a executar ou não: `i <- 1-`.
 
 Por último, a etapa a ser executada após o bloco de escopo durante cada laço de repetição. Esta última etapa geralmente é um incremento, decremento ou atribuição de variável: `i = i + 1`.
-
 ```python
 para var i = 0; i <= 10; i = i + 1:
     imprima(i)                         # Retornará os valores de 0 a 10.
+```
+
+## para cada ... [de|em] ...
+Variação da instrução `para` que visita cada elemento de um vetor e, para cada elemento visitado, executa o laço de repetição com este elemento definido em uma variável. 
+A sintaxe permite utilizar as palavras reservadas `de` ou `em`.
+Por exemplo:
+```python
+var vetor = [1, 2, 3, 4]
+para cada elemento em vetor:
+    imprima(elemento)                 # Retornará os valores de 1 a 4.
+
 ```
 
 # Interrupção de execução em laços de repetição
