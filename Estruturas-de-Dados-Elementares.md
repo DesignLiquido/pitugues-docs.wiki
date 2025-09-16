@@ -8,17 +8,6 @@ var a = "1
 a = "2"
 imprima(a); # Escreve 2 na saída
 ```
-
-# Constantes
-Constantes também armazenam um valor em memória, mas este valor não pode ser modificado até a finalização da execução.
-
-São declaradas com `constante`, `fixo` ou simplesmente `const`.
-
-```python
-const a = "1"
-a = "2" # Erro
-```
-
 # Atribuição múltipla
 
 Pituguês suporta atribuição múltipla de variáveis, ou seja, várias variáveis podem ser declaradas na mesma linha:
