@@ -14,6 +14,18 @@ classe Teste:
 var instanciar_classe_teste = Teste() # Irá retornar o texto "Classe instanciada!"
 ```
 
+### Isto
+Dentro de cada instância de método, existe a palavra reservada `isto`, que representa a própria instância da classe, ou o objeto propriamente dito.
+```python
+classe Teste:
+    construtor():
+        imprima(isto)
+
+var teste = Teste()  # Retornará "<objeto nome=Teste />"
+```
+
+
+
 ### Herança
 Podemos criar classes descendentes a partir de uma classe ancestral, em que a classe filha herda e possui permissão de acesso às mesmas características, propriedades e elementos da classe mãe, ao mesmo tempo que permite inclusão de novos elementos nela.
 
