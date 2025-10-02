@@ -68,8 +68,8 @@ função vetor_como_argumento(vetor):
 vetor_como_argumento([1, 2, 3]) # Retornará: [1, 2, 3]
 ```
 
-### Encapsulamento de valores com `*` em funções
-Pituguês aceita encapsular e receber diversos valores como parâmetro após indicar o operador `*`.
+### Empacotamento de valores com `*` em funções
+Pituguês aceita empacotar e receber diversos valores como parâmetro após indicar o operador `*`.
 ```python
 função encapsulando_valores(*argumentos):
     imprima(argumentos)
