@@ -68,6 +68,16 @@ função vetor_como_argumento(vetor):
 vetor_como_argumento([1, 2, 3]) # Retornará: [1, 2, 3]
 ```
 
+### Encapsulamento de valores com `*` em funções
+Pituguês aceita encapsular e receber diversos valores como parâmetro após indicar o operador `*`.
+```python
+função encapsulando_valores(*argumentos):
+    imprima(argumentos)
+
+
+encapsulando_valores(1, 2, 3) # Retornará um vetor com o valor: [1, 2, 3]
+```
+
 ## Função com retorno
 
 São funções que podem devolver valores, como no exemplo abaixo:
@@ -84,7 +94,7 @@ imprima(retorno_da_funcao)                    # Retornamos a variável em uma fu
 
 Funções podem ser atribuídas a variáveis ou constantes.
 
-```
+```python
 var multiplicacaoPorDois = funcao(a):
                                 retorna(a * 2)
 
