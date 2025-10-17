@@ -51,6 +51,25 @@ escreva(texto[-1]) # c
 
 Caso a posição não exista, a linguagem devolverá um erro de execução.
 
+## Concatenação de texto
+É permitido concatecar textos em Pituguês usando os operadors `+` e/ou `,`:
+```python
+var x = "Pituguês "
+var y = "é "
+var z = "demais!"
+
+imprima(x + y + z) # Retornará "Pituguês é demais!"
+
+var x = "Pituguês"
+var y = "é"
+var z = "demais!"
+
+imprima(x , y , z) # Retornará "Pituguês é demais!"
+```
+
+Obs.: embora ambas as formas retornem um resultado semelhante, quando usado a `,`, o espaçamento entre os textos é inferido; quando usado o `+`, precisamos incluir o espaçamento no texto.
+
+
 ## Interpolação de texto 
 
 Pituguês suporta interpolação de texto, ou seja, quando um texto possui em seu conteúdo algo como `${minha_variavel}`, e se minha_variável foi definida anteriormente, o novo texto terá o valor de `minha_variavel`.
