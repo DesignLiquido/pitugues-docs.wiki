@@ -138,6 +138,13 @@ imprima(t.inclui("dois")) # verdadeiro
 imprima(t.inclui("quatro")) # falso`
 ```
 
+#### `inverter()`
+
+```python
+var texto = "Texto invertido"
+imprima(texto.inverter()) # Deve retornar: oditrevni otxeT
+```
+
 #### `maiusculo()`
 
 ```python
