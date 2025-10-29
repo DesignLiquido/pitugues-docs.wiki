@@ -15,7 +15,7 @@ imprima(numero_aleatorio)
 
 ### `aleatorioEntre`
 
-Retorna um número inteiro aleatório entre os valores passados para a função. O primeiro parâmetro é o número `mínimo `e o segundo é o máximo`. `O valor gerado aleatoriamente nunca será igual ao número máximo passado para a função: sempre será uma unidade a menos que o máximo.
+Retorna um número inteiro aleatório entre os valores passados para a função. O primeiro parâmetro é o número `mínimo `e o segundo é o `máximo`. O valor gerado aleatoriamente nunca será igual ao número máximo passado para a função: sempre será uma unidade a menos que o máximo.
 
 ```python
 var numero_aleatorio = aleatorioEntre(1, 9)
