@@ -109,7 +109,8 @@ Operadores de comparação retornam sempre verdadeiro ou falso. Se os tipos de o
 
 São operadores tolerantes com operandos de tipos diferentes:
 
-* `==` – Igual a;
+* `==` – Igual a
+* `!=` – Diferente de
 
 Os operadores a seguir não são tolerantes com operandos de tipos diferentes e requerem que ambos os operandos sejam números:
 
