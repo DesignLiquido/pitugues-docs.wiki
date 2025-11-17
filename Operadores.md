@@ -15,6 +15,7 @@ Lista de operadores:
 * `>` – Maior que;
 * `<` – Menor que;
 * `==` – Igual a;
+* `!=` - Diferente de
 * `em` – em;
 * `e` – "E" lógico;
 * `ou` – "Ou" lógico.
@@ -121,8 +122,15 @@ Os operadores a seguir não são tolerantes com operandos de tipos diferentes e 
 
 ```python
 imprima(1 == 1) # Retorna verdadeiro
-imprima(1 ==2) # Retorna falso
+imprima(1 == 2) # Retorna falso
 ```
+
+## Diferente de 
+```python
+imprima(1 != 1) # Retorna falso
+imprima(1 != 2) # Retorna verdadeiro
+```
+
 
 ## Maior que
 
@@ -170,7 +178,7 @@ nulo        # falso
 falso       # falso
 ```
 
-# Operadores de pertenciamento
+# Operadores de pertencimento
 
 Pituguês implementa o operador `em`, que funciona da seguinte forma:
 
