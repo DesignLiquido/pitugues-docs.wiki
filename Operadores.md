@@ -6,6 +6,7 @@ Lista de operadores:
 * `/` - Divisão
 * `+` - Adição
 * `-` - Subtração
+* `!` - Negação
 * `%` - Resto da divisão (módulo)
 * `&` – "E" bit a bit;
 * `^` – "Ou exclusivo" bit a bit (xor);
