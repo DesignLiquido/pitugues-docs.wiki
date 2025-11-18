@@ -5,7 +5,7 @@ Funções são blocos de código que podem ou não devolver um valor ao final de
 Funções com nome podem ser declaradas usando a palavra-chave `funcao `(ou `função`), seguida de um nome de função, uma lista de argumentos dentro de parênteses, sendo cada elemento separado por vírgula, e, por fim, um bloco de escopo aninhado e indentado no corpo da função após `:`.
 
 ```python
-função escreva_olá_mundo():
+funcao escreva_olá_mundo():
     imprima("Olá, Mundo!")
 
 escreva_olá_mundo()
@@ -16,7 +16,7 @@ escreva_olá_mundo()
 Argumentos são variáveis ou constantes, obrigatórias ou opcionais, que são passadas na chamada da função. A passagem é por valor, ou seja, os valores dessas variáveis ou constantes são copiadas para o escopo da função. Variáveis ou constantes copiadas a partir de argumentos são chamadas de parâmetros.
 
 ```python
-função cumprimentar(nome):   # Declaração nomeada da função com parâmetro a receber
+funcao cumprimentar(nome):   # Declaração nomeada da função com parâmetro a receber
     imprima("Olá, ${nome}")  # Interpolação de texto com o parâmetro
 
 cumprimentar("Meu Nome")     # Invocação da função com o argumento a ser utilizado pelo parâmetro
@@ -35,7 +35,7 @@ O tipo do parâmetro é inferido pela linguagem.
 #### Exemplo de cálculo passando vários parâmetros:
 
 ```python
-função somar_com_varios_parametros(a, b, c):
+funcao somar_com_varios_parametros(a, b, c):
     imprima(a + b + c)
 
 somar_com_varios_parametros(1, 1, 1) # Retorna o valor 3
@@ -44,7 +44,7 @@ somar_com_varios_parametros(1, 1, 1) # Retorna o valor 3
 #### Exemplo de concatenação e interpolação passando vários parâmetros
 
 ```python
-função concatenar_com_varios_parametros(t1, t2, t3):
+funcao concatenar_com_varios_parametros(t1, t2, t3):
     imprima(t1 + t2 + 'o ${t3}')
 
 concatenar_com_varios_parametros('Você está ', 'aprendendo ', 'Pituguês!') # Retornará: "Você está aprendendo o Pituguês!"
@@ -53,7 +53,7 @@ concatenar_com_varios_parametros('Você está ', 'aprendendo ', 'Pituguês!') # 
 #### Exemplo com parâmetros de difentes tipos
 
 ```python
-função parametros_em_texto_e_numero(nome, ano_atual, ano_de_nascimento): 
+funcao parametros_em_texto_e_numero(nome, ano_atual, ano_de_nascimento): 
     imprima('Sou ${nome} e tenho ' + (ano_atual - ano_de_nascimento) + ' anos')
 
 parametros_em_texto_e_numero('Pituguês', 2025, 2020) # Retornará: "Sou Pituguês e tenho 5 anos"
@@ -62,7 +62,7 @@ parametros_em_texto_e_numero('Pituguês', 2025, 2020) # Retornará: "Sou Pitugu�
 #### Vetor como parâmetro:
 
 ```python
-função vetor_como_argumento(vetor):
+funcao vetor_como_argumento(vetor):
     imprima(vetor)
 
 vetor_como_argumento([1, 2, 3]) # Retornará: [1, 2, 3]
@@ -71,7 +71,7 @@ vetor_como_argumento([1, 2, 3]) # Retornará: [1, 2, 3]
 ### Empacotamento de valores com `*` em funções
 Pituguês aceita empacotar e receber diversos valores como parâmetro após indicar o operador `*`.
 ```python
-função encapsulando_valores(*argumentos):
+funcao encapsulando_valores(*argumentos):
     imprima(argumentos)
 
 
@@ -108,7 +108,7 @@ imprima(resultado) # Resultado: 10
 O `retorna` também pode ser usado para interrupção de execução:
 
 ```python
-função retorna_causando_interrupção():
+funcao retorna_causando_interrupção():
     imprima('O primeiro comando é executado')
     retorna
     imprima('Segundo comando não é executado')
