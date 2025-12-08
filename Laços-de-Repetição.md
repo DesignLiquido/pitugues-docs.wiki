@@ -57,9 +57,9 @@ o
 
 # Interrupção de execução em laços de repetição
 
-## `sustar`
+## `sustar` ou `quebrar`
 
-Para todos os blocos de escopo de laços de repetição (ou seja, instruções `enquanto`, `fazer` e `para`), é possível a interrupção da execução do bloco de escopo por meio da palavra reservada `sustar`. Por exemplo:
+Para todos os blocos de escopo de laços de repetição (ou seja, instruções `enquanto`, `fazer` e `para`), é possível a interrupção da execução do bloco de escopo por meio da palavra reservada `sustar` ou `quebrar`. Por exemplo:
 
 ```python
 var contador = 0
@@ -91,7 +91,7 @@ Exemplo em um `para`:
 var vetor = [1, 2, 3, 4]
 para cada i em vetor:
     se i == 3:
-        sustar
+        quebrar
     imprima(i)
 ```
 
