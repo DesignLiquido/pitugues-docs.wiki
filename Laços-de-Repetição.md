@@ -39,6 +39,22 @@ para cada elemento em vetor:
 
 ```
 
+Em Pituguês, dados do tipo `texto` são vetores e podem ser percorridos por laços de repetição:
+```python
+var valor_textual = 'texto'
+
+para cada i em valor_textual:
+    imprima(i)
+```
+Deverá retornar:
+```python
+t
+e
+x
+t
+o
+```
+
 # Interrupção de execução em laços de repetição
 
 ## `sustar`
