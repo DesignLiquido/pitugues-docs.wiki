@@ -72,7 +72,8 @@ Ou seja:
 Exemplo em um `para`:
 
 ```python
-para var i = 0; i < 5; i = i + 1:
+var vetor = [1, 2, 3, 4]
+para cada i em vetor:
     se i == 3:
         sustar
     imprima(i)
@@ -81,7 +82,6 @@ para var i = 0; i < 5; i = i + 1:
 Teremos o retorno:
 
 ```python
-0
 1
 2
 ```
