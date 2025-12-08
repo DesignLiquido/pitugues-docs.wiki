@@ -28,21 +28,8 @@ enquanto contador < 3
 ```
 
 # Para
-
-Declarações para usam 4 elementos: um inicializador, uma condição, um passo e um bloco de escopo. Não suporta repetições infinitas.
-
-O inicializador é a primeira instrução executada no comando `para`, como no exemplo abaixo: `var i = 0`, é usada para definir um ponto inicial da execução, como declarar a variável a ser usada nos demais argumentos.
-
-Logo após, é executada a condição que decide se o bloco de escopo continua a executar ou não: `i <- 1-`.
-
-Por último, a etapa a ser executada após o bloco de escopo durante cada laço de repetição. Esta última etapa geralmente é um incremento, decremento ou atribuição de variável: `i = i + 1`.
-```python
-para var i = 0; i <= 10; i = i + 1:
-    imprima(i)                         # Retornará os valores de 0 a 10.
-```
-
 ## para cada ... [de|em] ...
-Variação da instrução `para` que visita cada elemento de um vetor e, para cada elemento visitado, executa o laço de repetição com este elemento definido em uma variável. 
+Percorre cada elemento de um vetor e, para cada elemento visitado, executa o laço de repetição com este elemento definido em uma variável. 
 A sintaxe permite utilizar as palavras reservadas `de` ou `em`.
 Por exemplo:
 ```python
