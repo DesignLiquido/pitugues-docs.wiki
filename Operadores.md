@@ -193,6 +193,14 @@ imprima('b' em ['b']) # Retorna verdadeiro
 imprima('b' em 'abc') # Retorna verdadeiro
 ```
 
+Pode ser usado em vetores:
+```python
+var animais = ["cachorro", "gato", "tartaruga", "galinha"]
+
+se "gato" em animais:
+    imprima('sim')
+```
+
 # Operadores bit a bit
 
 Esses operadores só podem ser usados com números inteiros. Caso números reais (de ponto flutuante) sejam usados, serão convertidos para números inteiros, arredondando a parte decimal sempre para baixo. O retorno de cada uma dessas operações é sempre um número inteiro.
