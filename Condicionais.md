@@ -27,7 +27,7 @@ senao: # `senão` e `senao` são igualmente aceitos
 Caso a variável `num` seja atribuída a um valor não contemplado nas condicionais, será retornado o bloco `senão`:
 
 ```python
-var num = 3
+num = 3
 
 se num == 1:
     imprima('O número é 1')
