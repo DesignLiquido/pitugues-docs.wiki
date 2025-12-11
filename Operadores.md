@@ -28,7 +28,7 @@ Usado para atribuir valores a variáveis. É representado pelo símbolo `=`.
 Os operandos do lado esquerdo precisam ser variáveis. Os operandos do lado direito podem ser literais, variáveis, chamadas de função, operações matemáticas, etc.
 
 ```python
-var numero
+numero
 imprima(numero) # Exibe o valor "nulo"
 numero = 1
 imprima(numero) # Exibe o valor 1
@@ -37,7 +37,7 @@ imprima(numero) # Exibe o valor 1
 Para atribuir múltiplos valores na mesma linha, separe os valores por vírgula.
 
 ```python
-var a, b, c = 1, "valor texto", leia("Insira uma entrada: ")
+a, b, c = 1, "valor texto", leia("Insira uma entrada: ")
 ```
 
 # Operadores matemáticos
@@ -195,7 +195,7 @@ imprima('b' em 'abc') # Retorna verdadeiro
 
 Pode ser usado em vetores:
 ```python
-var animais = ["cachorro", "gato", "tartaruga", "galinha"]
+animais = ["cachorro", "gato", "tartaruga", "galinha"]
 
 se "gato" em animais:
     imprima('sim')
