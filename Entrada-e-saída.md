@@ -42,6 +42,6 @@ escreva("Minha comida favorita é ${comidaFavorita}")
 #### `leia()`
 
 ```python
-var entrada = leia("Informe um texto: ")
+entrada = leia("Informe um texto: ")
 imprima("Você informou: ${entrada}") # Retorna o valor inserido
 ```
