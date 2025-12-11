@@ -86,7 +86,7 @@ São funções que podem devolver valores, como no exemplo abaixo:
 funcao funcao_com_retorno():
     retorna "Este é o retorno da função!"
 
-var retorno_da_funcao = funcao_com_retorno()  # Atribuímos a função a uma variável
+retorno_da_funcao = funcao_com_retorno()  # Atribuímos a função a uma variável
 imprima(retorno_da_funcao)                    # Retornamos a variável em uma função imprima/escreva e será exibido o texto inserido no retorna
 ``` 
 
@@ -95,10 +95,10 @@ imprima(retorno_da_funcao)                    # Retornamos a variável em uma fu
 Funções podem ser atribuídas a variáveis ou constantes.
 
 ```python
-var multiplicacaoPorDois = funcao(a):
+multiplicacaoPorDois = funcao(a):
                                 retorna(a * 2)
 
-var resultado = multiplicacaoPorDois(5)
+resultado = multiplicacaoPorDois(5)
 
 imprima(resultado) # Resultado: 10
 ```
@@ -117,7 +117,7 @@ funcao retorna_causando_interrupção():
 Ao atribuirmos a função a uma variável, teremos:
 
 ```python
-var teste = retorna_causando_interrupção()
+teste = retorna_causando_interrupção()
 ```
 
 Escreverá na saída padrão:
@@ -155,10 +155,10 @@ funcao fibonacci(n):
     se n == 1:
         retorna 1
     
-    var n1 = n - 1
-    var n2 = n - 2
-    var f1 = fibonacci(n1)
-    var f2 = fibonacci(n2)
+    n1 = n - 1
+    n2 = n - 2
+    f1 = fibonacci(n1)
+    f2 = fibonacci(n2)
     retorna f1 + f2
 
 imprima(fibonacci(6))   # Retornará o valor 8
