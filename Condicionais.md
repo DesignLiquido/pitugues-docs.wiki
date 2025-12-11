@@ -14,7 +14,7 @@ O bloco de escopo de uma instrução `se` é executado se a condição for avali
 Se a instrução `se` não for executada, e nenhuma instrução `senão se` também não for, o bloco `senão` será executado, se fornecido.
 
 ```python
-var num = 2
+num = 2
 
 se num == 1:
     imprima('O número é 1')
