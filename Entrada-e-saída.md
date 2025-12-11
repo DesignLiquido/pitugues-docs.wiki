@@ -8,7 +8,7 @@ Ambos métodos têm a mesma finalidade de saída de dados e aceitam N argumentos
 
 ```python
 escreva(1) # Escreverá: 1
-var a = 'Texto'
+a = 'Texto'
 escreva(a) # Escreverá: Texto
 imprima(a, 1, 2, 3) # Escreverá: Texto 1 2 3
 ```
@@ -17,7 +17,7 @@ imprima(a, 1, 2, 3) # Escreverá: Texto 1 2 3
 Para ler dados da entrada do usuário, você pode usar o método leia(), que aceita 0 ou 1 argumentos.
 
 ```python
-var entrada = leia("Informe um texto: ")
+entrada = leia("Informe um texto: ")
 imprima(entrada) # Retorna o valor inserido
 ```
 
@@ -35,7 +35,7 @@ Ambos os métodos suportam interpolação de texto:
 #### `escreva()` ou `imprima()`
 
 ```python
-var comidaFavorita = 'strogonoff'
+comidaFavorita = 'strogonoff'
 escreva("Minha comida favorita é ${comidaFavorita}")
 ```
 
