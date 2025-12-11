@@ -5,7 +5,7 @@ As declarações `enquanto` no Pituguês operam de maneira semelhante à maioria
 O exemplo a seguir irá retornar o valor da variável, depois será incrementada, verificará se a condoção é atendida e irá retornar o novo valor variável entre as posições 0 e 3:
 
 ```python
-var contador = 0
+contador = 0
 enquanto contador < 3:
     imprima(contador) # Retorna seu valor atual: 0, 1, 2
     contador = contador + 1 # Incrementa o valor da variável
@@ -20,7 +20,7 @@ Diferente da instrução `enquanto`, o teste da condição para decidir se o blo
 Neste exemplo a variável será retornada, incrementada e, por última, será verificada se seu valor atual está entre 0 e 3 para depois retornar o novo valor:
 
 ```python
-var contador = 0
+contador = 0
 fazer:
     imprima(contador)
     contador = contador + 1
@@ -33,7 +33,7 @@ Percorre cada elemento de um vetor e, para cada elemento visitado, executa o la�
 A sintaxe permite utilizar as palavras reservadas `de` ou `em`.
 Por exemplo:
 ```python
-var vetor = [1, 2, 3, 4]
+vetor = [1, 2, 3, 4]
 para cada elemento em vetor:
     imprima(elemento)                 # Retornará os valores de 1 a 4.
 
@@ -41,7 +41,7 @@ para cada elemento em vetor:
 
 Em Pituguês, dados do tipo `texto` são vetores e podem ser percorridos por laços de repetição:
 ```python
-var valor_textual = 'texto'
+valor_textual = 'texto'
 
 para cada i em valor_textual:
     imprima(i)
@@ -62,7 +62,7 @@ o
 Para todos os blocos de escopo de laços de repetição (ou seja, instruções `enquanto`, `fazer` e `para`), é possível a interrupção da execução do bloco de escopo por meio da palavra reservada `sustar` ou `quebrar`. Por exemplo:
 
 ```python
-var contador = 0
+contador = 0
 enquanto verdadeiro:
     escreva(contador)
     contador = contador + 1
@@ -88,7 +88,7 @@ Ou seja:
 Exemplo em um `para`:
 
 ```python
-var vetor = [1, 2, 3, 4]
+vetor = [1, 2, 3, 4]
 para cada i em vetor:
     se i == 3:
         quebrar
