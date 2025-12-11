@@ -4,7 +4,7 @@ Variáveis podem ter seus valores alterados a qualquer momento do código e, ass
 Declaração de variável:
 
 ```python
-var a = "1
+a = "1
 a = "2"
 imprima(a); # Escreve 2 na saída
 ```
@@ -13,7 +13,7 @@ imprima(a); # Escreve 2 na saída
 Pituguês suporta atribuição múltipla de variáveis, ou seja, várias variáveis podem ser declaradas na mesma linha:
 
 ```python
-const g, h, i = 10, "Olá Mundo", 15
+g, h, i = 10, "Olá Mundo", 15
 imprima(g, h, i); # Escreve na saída -> 10 Olá Mundo 15
 ```
 
@@ -38,8 +38,8 @@ Pituguês trabalha com os seguintes tipos de dados:
 Variáveis do tipo texto são expressas com `" "` ou `' '`.
 
 ```python
-var texto = "abc"
-var texto2 = 'abc'
+texto = "abc"
+texto2 = 'abc'
 ```
 
 Por definição, variáveis e literais do tipo texto são vetores, ou seja, podem ter seus elementos acessados por um índice, que pode ser positivo ou negativo. Se positivo, a busca pelo valor é feita da esquerda para a direita (do primeiro elemento até o último). Se negativo, a busca é feita da direita para a esquerda (do último elemento até o primeiro):
@@ -54,15 +54,15 @@ Caso a posição não exista, a linguagem devolverá um erro de execução.
 ## Concatenação de texto
 É permitido concatecar textos em Pituguês usando os operadors `+` e/ou `,`:
 ```python
-var x = "Pituguês "
-var y = "é "
-var z = "demais!"
+x = "Pituguês "
+y = "é "
+z = "demais!"
 
 imprima(x + y + z) # Retornará "Pituguês é demais!"
 
-var x = "Pituguês"
-var y = "é"
-var z = "demais!"
+x = "Pituguês"
+y = "é"
+z = "demais!"
 
 imprima(x , y , z) # Retornará "Pituguês é demais!"
 ```
@@ -77,7 +77,7 @@ Pituguês suporta interpolação de texto, ou seja, quando um texto possui em se
 Exemplo:
 
 ```python
-var minha_variavel = "Strogonoff"
+minha_variavel = "Strogonoff"
 imprima("Eu gosto de ${minha_variavel}") # Escreverá "Eu gosto de Strogonoff"
 ```
 
@@ -88,43 +88,43 @@ Todos os métodos de texto podem ser acessados colocando um ponto ao final da va
 #### `aparar()`
 
 ```python
-var t = "   meu texto com espaços no início e no fim       "`
+t = "   meu texto com espaços no início e no fim       "`
 imprima("|" + t.aparar() + "|") # "|meu texto com espaços no início e no fim|"
 ```
 
 #### `apararFim()`
 
 ```python
-var t = "   meu texto com espaços no início e no fim       "
+t = "   meu texto com espaços no início e no fim       "
 imprima("|" + t.apararFim() + "|") # "|   meu texto com espaços no início e no fim|"
 ```
 
 #### `apararInicio()`
 
 ```python
-var t = "   meu texto com espaços no início e no fim       "
+t = "   meu texto com espaços no início e no fim       "
 imprima("|" + t.apararInicio() + "|") # "|meu texto com espaços no início e no fim       |"
 ```
 
 #### `concatenar()`
 
 ```python
-var t1 = "um"
-var t2 = "dois três"
+t1 = "um"
+t2 = "dois três"
 imprima(t1.concatenar(t2)) # "umdois três"
 ```
 
 #### `dividir()`
 
 ```python
-var t = "um dois três"
+t = "um dois três"
 imprima(t.dividir(' ')) # ['um','dois','três']
 ```
 
 #### `fatiar()`
 
 ```python
-var t = "Um dois três quatro"
+t = "Um dois três quatro"
 imprima(t.fatiar(3, 7)) # "dois"
 imprima(t.fatiar(8, 12)) # "três"
 imprima(t.fatiar(8)) # "três quatro", ou seja, seleciona tudo da posição 8 até o final do texto.
@@ -133,7 +133,7 @@ imprima(t.fatiar(8)) # "três quatro", ou seja, seleciona tudo da posição 8 at
 #### `inclui()`
 
 ```python
-var t = "um dois três"
+t = "um dois três"
 imprima(t.inclui("dois")) # verdadeiro
 imprima(t.inclui("quatro")) # falso`
 ```
@@ -141,35 +141,35 @@ imprima(t.inclui("quatro")) # falso`
 #### `inverter()`
 
 ```python
-var texto = "Texto invertido"
+texto = "Texto invertido"
 imprima(texto.inverter()) # Deve retornar: oditrevni otxeT
 ```
 
 #### `maiusculo()`
 
 ```python
-var t = "tudo em minúsculo"
+t = "tudo em minúsculo"
 imprima(t.maiusculo()) # Imprimirá "TUDO EM MINÚSCULO"
 ```
 
 #### `minusculo()`
 
 ```python
-var t = "TUDO EM MAIÚSCULO"
+t = "TUDO EM MAIÚSCULO"
 imprima(t.minusculo()) # Imprimirá "tudo em maiúsculo"
 ```
 
 #### `substituir()`
 
 ```python
-var t = "Eu gosto de caju"
+t = "Eu gosto de caju"
 imprima(t.substituir("caju", "graviola")) # Resultado será "Eu gosto de graviola"
 ```
 
 #### `subtexto()`
 
 ```python
-var t = "Eu gosto de caju e de graviola"
+t = "Eu gosto de caju e de graviola"
 imprima(t.subtexto(3, 16)) # Resultado será "gosto de caju"
 ```
 
@@ -178,8 +178,8 @@ imprima(t.subtexto(3, 16)) # Resultado será "gosto de caju"
 Números são inteiros ou de ponto flutuante (com parte decimal). Por padrão, todos os números são armazenados como ponto flutuante.
 
 ```python
-var numeroInteiro = 3
-var numeroFlutuante = 8.5
+numero_inteiro = 3
+numero_flutuante = 8.5
 ```
 
 Normalmente, números carregam o tipo `número`, mas podem carregar também o tipo `inteiro `quando convertidos explicitamente para inteiro. O tipo `inteiro `é um subtipo de `número`.
@@ -189,14 +189,14 @@ Normalmente, números carregam o tipo `número`, mas podem carregar também o ti
 #### `arredondarParaBaixo()`
 
 ```python
-var valor = 5.7
+valor = 5.7
 imprima(valor.arredondarParaBaixo()) # 5
 ```
 
 #### `arredondarParaCima()`
 
 ```python
-var valor = 2.5
+valor = 2.5
 imprima(valor.arredondarParaCima()) # 3
 ```
 
@@ -205,8 +205,8 @@ imprima(valor.arredondarParaCima()) # 3
 Tipo de variável que pode conter apenas dois valores: `verdadeiro `ou `falso`.
 
 ```python
-var variavel1 = verdadeiro
-var variavel0 = falso
+variavel1 = verdadeiro
+variavel0 = falso
 ```
 
 ## Vetor
@@ -218,8 +218,8 @@ A declaração de um vetor é semelhante a uma variável simples, com a diferen�
 Vetores são declarados com `[]` e seus elementos são separados por `,`.
 
 ```python
-var vetor = [1, "2"]
-var vetorVazio = []
+vetor = [1, "2"]
+vetorVazio = []
 
 imprima(vetorVazio) # Retorna o par de colchetes vazio
 imprima([1, "2"][0]) # Retorna 1
@@ -229,7 +229,7 @@ imprima(vetor[2]) # Sem retorno e não interrompe a execução do código
 Vetores podem ter valores de diferentes tipos e aumentam de tamanho dinamicamente, se necessário:
 
 ```python
-var vetor = [1, "2"]
+vetor = [1, "2"]
 vetor[2] = 3
 imprima(vetor) # Retorna [1, '2', 3]
 ```
@@ -237,7 +237,7 @@ imprima(vetor) # Retorna [1, '2', 3]
 Caso uma nova posição no vetor seja maior que o tamanho, todas as posições entre o último elemento anterior e o novo último elemento são preenchidas com `null`:
 
 ```python
-var vetor = [1, "2"]
+vetor = [1, "2"]
 vetor[3] = 3`
 escreva(vetor) # retorna [1, '2', null, 3]
 ```
@@ -245,8 +245,8 @@ escreva(vetor) # retorna [1, '2', null, 3]
 O índice usado para acessar um elemento de um vetor pode ser número inteiro zero, positivo ou negativo. Se for zero ou positivo, a posição a ser acessada conta a partir do primeiro elemento do vetor. Caso seja negativo, a posição a ser acessada conta a partir do último elemento do vetor.
 
 ```python
-var texto = "abc"`
-var texto2 = 'abc'
+texto = "abc"`
+texto2 = 'abc'
 
 imprima("abc"[0]) # Retorna a
 imprima(texto[-1]) # Retorna c
@@ -257,7 +257,7 @@ imprima(texto[-1]) # Retorna c
 #### `adicionar()`
 
 ```python
-var v = []
+v = []
 v.adicionar(7)
 v.adicionar(5)
 v.adicionar(3)
@@ -267,14 +267,14 @@ imprima(v) # Adiciona ao vetor os valores: [7, 5, 3]
 #### `concatenar()`
 
 ```python
-var v = [7, 5, 3]
+v = [7, 5, 3]
 escreva(v.concatenar([1, 2, 4])) # Resultado do vetor [7, 5, 3, 1, 2, 4]
 ```
 
 #### `empilhar()`
 
 ```python
-var v = []
+v = []
 v.empilhar(7)
 v.empilhar(5)
 v.empilhar(3)
@@ -284,7 +284,7 @@ imprima(v) # Resultado do vetor [7, 5, 3]
 #### `fatiar()`
 
 ```python
-var v = [1, 2, 3, 4, 5]
+v = [1, 2, 3, 4, 5]
 imprima(v.fatiar(2, 4)) # Retorna os valores entre os índices 2 e 4: "[3, 4]"
 imprima(v.fatiar(2)) # Retorna os valore a partir do índice 2: "[3, 4, 5]"
 ```
@@ -292,7 +292,7 @@ imprima(v.fatiar(2)) # Retorna os valore a partir do índice 2: "[3, 4, 5]"
 #### `inclui()`
 
 ```python
-var v = [1, 2, 3]
+v = [1, 2, 3]
 imprima(v.inclui(2)) # Retorna o valor lógico 'verdadeiro'
 imprima(v.inclui(4)) # Retorna o valor lógico 'falso'
 ```
@@ -300,23 +300,23 @@ imprima(v.inclui(4)) # Retorna o valor lógico 'falso'
 #### `inverter()`
 
 ```python
-var v = [1, 2, 3]
+v = [1, 2, 3]
 imprima(v.inverter()) # Retorna os valores invertidos: [3, 2, 1]
 ```
 
 #### `juntar()`
 
 ```python
-var v = [1, 2, 3]
+v = [1, 2, 3]
 imprima(v.juntar(':'))
 ```
 #### mapear()
 Percorre um vetor executando uma função para cada item desse mesmo vetor.
 
 ```python
-var vetor = [1, 2, 3]
+vetor = [1, 2, 3]
 
-var fn = funcao(valor):
+fn = funcao(valor):
             retorna valor * 2
 
 imprima(mapear(vetor,fn)) # Retorna um vetor com os resultados: [2, 4, 6]
@@ -327,21 +327,21 @@ imprima(mapear(vetor,fn)) # Retorna um vetor com os resultados: [2, 4, 6]
 A ordenação padrão é ascendente, ou seja, para o caso de números, a ordem fica do menor para o maior.
 
 ```python
-var v = [4, 2, 12, 5]
+v = [4, 2, 12, 5]
 imprima(v.ordenar()) # Resultado: [2, 4, 5, 12]
 ```
 
 Para o caso de textos, a ordenação é feita em ordem alfabética, caractere a caractere.
 
 ```python
-var v = ["aaa", "a", "aba", "abb", "abc"]
+v = ["aaa", "a", "aba", "abb", "abc"]
 imprima(v.ordenar()) # Resultado: ["a", "aaa", "aba", "abb", "abc"]
 ```
 
 `ordenar()` também aceita um argumento que descreve como a ordenação deve ser feita, através de uma função que retorna inteiros. O algoritmo é a ordenação bolha. Se o inteiro for maior que zero, os elementos devem ser trocados de lugar.
 
 ```python
-var numeros = [4, 2, 12, 8]
+numeros = [4, 2, 12, 8]
 numeros.ordenar(
     `funcao(a, b):
         `retorna b - a
@@ -352,35 +352,35 @@ imprima(numeros) # Resultado: [12, 8, 4, 2]
 #### `remover(elemento)`
 
 ```python
-var vetor = [1, 2, 3]
+vetor = [1, 2, 3]
 imprima(vetor.remover(2)) # Retorna [1, 3]
 ```
 
 #### `removerPrimeiro()`
 
 ```python
-var vetor = [1, 2, 3]
+vetor = [1, 2, 3]
 imprima(vetor.removerPrimeiro()) # Retorna o valor: 1
 ```
 
 #### `removerUltimo()`
 
 ```python
-var vetor = [1, 2, 3]
+vetor = [1, 2, 3]
 imprima(vetor.removerUltimo()) # Retorna o valor: 3
 ```
 
 #### `somar()`
 
 ```python
-var vetor = [1, 2, 3]
+vetor = [1, 2, 3]
 imprima(vetor.somar()) # Resultado da soma: 6
 ```
 
 #### `tamanho()`
 
 ```python
-var vetor = [1, 2, 3]
+vetor = [1, 2, 3]
 imprima(tamanho(vetor)) # Retorna o comprimento do vetor: 3
 imprima(vetor.tamanho()) # Retorna o comprimento do vetor: 3
 ```
@@ -389,7 +389,7 @@ imprima(vetor.tamanho()) # Retorna o comprimento do vetor: 3
 Dicionários são estruturas que contêm uma chave de identificação única e um valor associado a ela: não existem dois elementos distintos em um dicionário com a mesma chave, mas duas chaves diferentes podem ter um mesmo valor. 
 
 ```python
-var dicionario = {'chave':'valor'}
+dicionario = {'chave':'valor'}
 ```
 
 Chaves podem ser acessadas ou por literais de texto entre colchetes (dicionario['chave']) ou por ponto seguido pelo nome da chave (dicionario.chave).
@@ -406,7 +406,7 @@ dicionario['chave'] = 2
 #### chaves()
 Retorna apenas as chaves existentes no dicionário"
 ```python
-var dicionario = {
+dicionario = {
     'chave1':'valor1', 
     'chave2':'valor2',
     'chave3':'valor3'
@@ -417,7 +417,7 @@ imprima(dicionario.chaves())
 #### contem() ou contém()
 Verifica a existência de uma chave ao retornar `verdadeiro` ou `falso`
 ```python
-var dicionario = {
+dicionario = {
     'chave1':'valor1', 
     'chave2':'valor2',
     'chave3':'valor3'
@@ -430,7 +430,7 @@ imprima(dicionario.contém('chave4')) # Retorna 'falso'
 #### remover()
 Remove a chave indicada:
 ```python
-var dicionario = {
+dicionario = {
     'chave1':'valor1', 
     'chave2':'valor2',
     'chave3':'valor3'
@@ -443,7 +443,7 @@ imprima(dicionario) # Retorna o dicionário sem a `chave1` e seu referidos valor
 #### valores()
 Retorna apenas os valores contidos em cada chave do dicionário:
 ```python
-var dicionario = {
+dicionario = {
     'chave1':'valor1', 
     'chave2':'valor2',
     'chave3':'valor3'
@@ -456,14 +456,14 @@ imprima(dicionario.valores())
 Estrutura de dados vazia.
 
 ```python
-var variavel_nula
+variavel_nula
 imprima(variavel_nula) # Retorna valor: nulo
 ```
 
 Valores nulos também podem ser declarados explicitamente:
 
 ```python
-var variavel_nula = nulo
+variavel_nula = nulo
 imprima(variavel_nula) # Retorna valor: nulo
 ```
 
