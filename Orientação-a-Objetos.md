@@ -11,7 +11,7 @@ classe Teste:
    construtor():
        imprima('Classe instanciada!')
 
-var instanciar_classe_teste = Teste() # Irá retornar o texto "Classe instanciada!"
+instanciar_classe_teste = Teste() # Irá retornar o texto "Classe instanciada!"
 ```
 
 ### Isto
@@ -21,7 +21,7 @@ classe Teste:
     construtor():
         imprima(isto)
 
-var teste = Teste()  # Retornará "<objeto nome=Teste />"
+teste = Teste()  # Retornará "<objeto nome=Teste />"
 ```
 
 
@@ -39,7 +39,7 @@ classe Cachorro(Animal):
     função latir():
         imprima('Au Au Au Au')
 
-var nomeDoCachorro  = Cachorro()
+nomeDoCachorro  = Cachorro()
 nomeDoCachorro.latir()    # Função desenvolvida na classe filha que retornará o texto "Au Au Au Au"
 nomeDoCachorro.correr()   # Função desenvolvida na classe mãe, mas chamada pela filha e retornará o texto "Correndo Loucamente"
 ```
@@ -55,6 +55,6 @@ classe Amigo(Procurando):
         super()
         imprima('Amigo, estou aqui!')
 
-var amigo = Amigo()  
+amigo = Amigo()  
 # Através da instância da classe filha, serão retornados ambos valores textuais "Amigo, onde está você?", da classe mãe, e "Amigo, estou aqui!", da classe filha.
 ```
