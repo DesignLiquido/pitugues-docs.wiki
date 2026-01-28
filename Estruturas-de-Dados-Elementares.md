@@ -72,7 +72,7 @@ Obs.: embora ambas as formas retornem um resultado semelhante, quando usado a `,
 
 ## Interpolação de texto 
 
-Pituguês suporta interpolação de texto, ou seja, quando um texto possui em seu conteúdo algo como `${minha_variavel}`, e se minha_variável foi definida anteriormente, o novo texto terá o valor de `minha_variavel`.
+Pituguês suporta interpolação de texto a partir do método `f-strings`.
 
 Exemplo:
 
