@@ -78,7 +78,7 @@ Exemplo:
 
 ```python
 minha_variavel = "Strogonoff"
-imprima("Eu gosto de ${minha_variavel}") # Escreverá "Eu gosto de Strogonoff"
+imprima(f"Eu gosto de {minha_variavel}") # Escreverá "Eu gosto de Strogonoff"
 ```
 
 ## Métodos de texto
