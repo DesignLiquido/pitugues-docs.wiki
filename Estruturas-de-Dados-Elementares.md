@@ -456,13 +456,6 @@ imprima(dicionario.valores())
 Estrutura de dados vazia.
 
 ```python
-variavel_nula
-imprima(variavel_nula) # Retorna valor: nulo
-```
-
-Valores nulos também podem ser declarados explicitamente:
-
-```python
 variavel_nula = nulo
 imprima(variavel_nula) # Retorna valor: nulo
 ```
