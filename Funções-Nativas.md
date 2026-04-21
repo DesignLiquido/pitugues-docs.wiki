@@ -59,6 +59,40 @@ Transforma valores quaisquer, seja qual for o tipo deles, em texto.
 numero_para_texto = 10
 imprima(10 + texto(numero_para_texto)) # Concatena os valores. Resultado: 1010
 ```
+# Funções matemáticas
+
+### `arredondar(numero, casasDecimais)`
+
+Arredonda um número para a quantidade informada de casas decimais.
+
+```python
+numero = 3.141592
+imprima(arredondar(numero, 2)) # Retorna 3.14
+```
+
+### `maximo(vetor)`
+
+Retorna o maior valor presente no vetor.
+
+```python
+imprima(maximo([3, 9, 2])) # Retorna 9
+```
+
+### `minimo(vetor)`
+
+Retorna o menor valor presente no vetor.
+
+```python
+imprima(minimo([3, 9, 2])) # Retorna 2
+```
+
+### `somar(vetor)`
+
+Soma todos os valores numéricos do vetor.
+
+```python
+imprima(somar([1, 2, 3, 4])) # Retorna 10
+```
 
 # Funções para vetores
 
@@ -71,7 +105,7 @@ vetor_nomes = ["Lucas", "Heictor", "Julio", "Brennus", "Arleson"]
 imprima(ordenar(vetor_nomes)) # Saída: Arleson, Brennus, Heictor, Julio, Lucas
 
 vetor_numeros = [1, 2, 6, 7, 3, 4]
-imprima(ordenar(vetor_numeros)) Saída: 1, 2, 3, 4, 6, 7
+imprima(ordenar(vetor_numeros)) # Saída: [1, 2, 3, 4, 6, 7]
 ```
 
 ### `tamanho(objeto)`
@@ -83,5 +117,16 @@ vetor = [1, 2, 3]
 imprima(tamanho(vetor)) # Retorna o comprimento do vetor: 3
 
 palavra = "pitugues"
-imprima(palavra.tamanho()) # Retorna o comprimento do texto: 8
+imprima(tamanho(palavra)) # Retorna o comprimento do texto: 8
+```
+
+### `algum(vetor, funcaoPesquisa)`
+
+Retorna `verdadeiro` quando pelo menos um elemento do vetor satisfaz a função recebida. Se nenhum elemento passar no teste, retorna `falso`.
+
+```python
+numeros = [1, 2, 3, 4, 5]
+temPar = algum(numeros, funcao(n): n % 2 == 0)
+
+imprima(temPar) # Retorna verdadeiro
 ```
