@@ -19,7 +19,7 @@ Retorna um número inteiro aleatório entre os valores passados para a função.
 
 ```python
 numero_aleatorio = aleatorio_entre(1, 9)
-escreva(numero_aleatorio) # Retornará um valor entre 1 e 8.
+imprima(numero_aleatorio) # Retornará um valor entre 1 e 8.
 ```
 
 # Conversões de tipo
@@ -59,6 +59,27 @@ Transforma valores quaisquer, seja qual for o tipo deles, em texto.
 numero_para_texto = 10
 imprima(10 + texto(numero_para_texto)) # Concatena os valores. Resultado: 1010
 ```
+
+# Conversões de estruturas
+
+### `tupla(vetor)`
+
+Converte um vetor em uma tupla.
+
+```python
+pares = [2, 4, 6, 8, 10]
+imprima(tupla(pares)) # Retorna (2, 4, 6, 8, 10)
+```
+
+### `vetor(tupla)`
+
+Converte uma tupla em um vetor.
+
+```python
+pares = (2, 4, 6, 8, 10)
+imprima(vetor(pares)) # Retorna [2, 4, 6, 8, 10]
+```
+
 # Funções matemáticas
 
 ### `arredondar(numero, casasDecimais)`
