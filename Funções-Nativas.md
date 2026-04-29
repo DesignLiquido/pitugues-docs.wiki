@@ -39,7 +39,7 @@ Converte um número inteiro, ou texto que não apresente letras, em um número, 
 
 ```python
 texto_para_numero = "111"
-imprima(111 + número(texto_para_numero)) # Resultado: 222
+imprima(111 + numero(texto_para_numero)) # Resultado: 222
 ```
 
 ### `real(numero)`
@@ -115,19 +115,170 @@ Soma todos os valores numéricos do vetor.
 imprima(somar([1, 2, 3, 4])) # Retorna 10
 ```
 
-# Funções para vetores
+# Funções sobre iteráveis
+
+Iteráveis incluem estruturas como vetores, textos e outras coleções de dados.
+
+## Busca e verificação
+
+### `encontrar(vetor, funcaoPesquisa)`
+
+Retorna o primeiro elemento do vetor que satisfaz a função recebida. Se nenhum elemento passar no teste, retorna `nulo`.
+
+```python
+numeros = [1, 2, 3, 4, 5]
+pares = encontrar(numeros, funcao(n): n % 2 == 0)
+imprima(pares) # Retorna 2
+```
+
+### `primeiro_em_condicao(vetor, funcaoFiltragem)`
+
+Retorna o primeiro elemento do vetor que satisfaz a função recebida. Se nenhum elemento passar no teste, retorna `nulo`.
+
+```python
+numeros = [1, 2, 3, 4, 5]
+primeiroPar = primeiro_em_condicao(numeros, funcao(n): n % 2 == 0)
+imprima(primeiroPar) # Retorna 2
+```
+
+### `encontrar_indice(vetor, funcaoPesquisa)`
+Retorna o índice do primeiro elemento do vetor que satisfaz a função recebida. Se nenhum elemento passar no teste, retorna `nulo`.
+
+```python
+frutas = ["maçã", "banana", "laranja"]
+indice = encontrar_indice(frutas, funcao(f): f == "banana")
+imprima(indice) # Retorna 1
+```
+
+### `encontrar_ultimo(vetor, funcaoPesquisa)`
+Retorna o último elemento do vetor que satisfaz a função recebida. Se nenhum elemento passar no teste, retorna `nulo`.
+
+```python
+numeros = [2, 4, 6, 7, 9]
+ultimoPar = encontrar_ultimo(numeros, funcao(n): n % 2 == 0)
+imprima(ultimoPar) # Retorna 6
+```
+
+### `encontrar_ultimo_indice(vetor, funcaoPesquisa)`
+Retorna o índice do último elemento do vetor que satisfaz a função recebida. Se nenhum elemento passar no teste, retorna `nulo`.
+
+```python
+numeros = [2, 4, 6, 7, 9]
+ultimoParIndice = encontrar_ultimo_indice(numeros, funcao(n): n % 2 == 0)
+imprima(ultimoParIndice) # Retorna 2
+```
+
+### `incluido(vetor, valor)`
+Retorna `verdadeiro` se o valor estiver presente no vetor, e `falso` caso contrário.
+
+```python
+frutas = ["maçã", "banana", "laranja"]
+imprima(incluido(frutas, "banana")) # Retorna verdadeiro
+imprima(incluido(frutas, "uva")) # Retorna falso
+```
+
+### `algum(vetor, funcaoPesquisa)`
+
+Retorna `verdadeiro` quando pelo menos um elemento do vetor satisfaz a função recebida. Se nenhum elemento passar no teste, retorna `falso`.
+
+```python
+numeros = [1, 2, 3, 4, 5]
+temPar = algum(numeros, funcao(n): n % 2 == 0)
+imprima(temPar) # Retorna verdadeiro
+```
+
+### `todos(iteravel)`
+Retorna `verdadeiro` se todos os elementos do iterável forem considerados verdadeiros, e `falso` caso contrário.
+
+```python
+numeros = [1, 2, 3, 4, 5]
+todosPositivos = todos(numeros)
+imprima(todosPositivos) # Retorna verdadeiro
+```
+
+### `todos_em_condicao(iteravel, funcaoCondicional)`
+
+Retorna `verdadeiro` se todos os elementos do iterável satisfazem a função recebida. Equivalente a `todos` com uma condição personalizada.
+
+```python
+numeros = [2, 4, 6, 8]
+todosPares = todos_em_condicao(numeros, funcao(n): n % 2 == 0)
+imprima(todosPares) # Retorna verdadeiro
+```
+
+## Transformação
+
+### `mapear(vetor, funcaoMapeamento)`
+Retorna um novo vetor, onde cada elemento é o resultado da aplicação da função recebida a cada elemento do vetor original.
+
+```python
+numeros = [1, 2, 3]
+resultado = mapear(numeros, funcao(x): x * 2)
+imprima(resultado) # Retorna [2, 4, 6]
+```
+
+### `filtrar_por(vetor, funcaoFiltragem)`
+Retorna um novo vetor, contendo apenas os elementos do vetor original que satisfazem a função recebida.
+
+```python
+numeros = [1, 2, 3, 4, 5]
+pares = filtrar_por(numeros, funcao(n): n % 2 == 0)
+imprima(pares) # Retorna [2, 4]
+```
+
+### `reduzir(vetor, funcaoReducao, valorInicial)`
+Aplica uma função a um acumulador e cada elemento do vetor para reduzi-lo a um único valor. O valor inicial é o valor do acumulador antes de processar o primeiro elemento do vetor.
+
+```python
+numeros = [1, 2, 3, 4]
+resultado = reduzir(
+    numeros,
+    funcao(acumulado, atual): acumulado + atual,
+    0
+)
+imprima(resultado) # Retorna 10
+```
 
 ### `ordenar(vetor)`
 
-Fornece a função `ordenar()` para realizar a ordenação dos valores em ordem crescente. Esta função só aceita vetores.
+Retorna um novo vetor, contendo os mesmos elementos do vetor original, mas ordenados em ordem crescente. Para textos, a ordenação é alfabética.
 
 ```python
 vetor_nomes = ["Lucas", "Heictor", "Julio", "Brennus", "Arleson"]
-imprima(ordenar(vetor_nomes)) # Saída: Arleson, Brennus, Heictor, Julio, Lucas
+imprima(ordenar(vetor_nomes)) 
+# Saída: Arleson, Brennus, Heictor, Julio, Lucas
 
 vetor_numeros = [1, 2, 6, 7, 3, 4]
-imprima(ordenar(vetor_numeros)) # Saída: [1, 2, 3, 4, 6, 7]
+imprima(ordenar(vetor_numeros)) 
+# Saída: [1, 2, 3, 4, 6, 7]
 ```
+
+## Iteração
+
+### `para_cada(vetor, funcaoFiltragem)`
+Aplica a função recebida a cada elemento do vetor, sem retornar um novo vetor.
+
+```python
+nomes = ["Ana", "Bruno", "Carlos"]
+para_cada(nomes, funcao(nome): imprima("Olá, " + nome + "!"))
+# Saída:
+# Olá, Ana!
+# Olá, Bruno!
+# Olá, Carlos!
+```
+
+## Geração
+
+### `intervalo(valorInicial, valorFinal?, valorPasso?)`
+Gera um vetor de números, começando pelo `valorInicial`, e terminando antes do `valorFinal`, com um passo de `valorPasso` entre cada número. Se o `valorFinal` não for fornecido, o intervalo irá de 0 até o `valorInicial`. Se o `valorPasso` não for fornecido, ele será 1 por padrão.
+
+```python
+imprima(intervalo(5)) # Retorna [0, 1, 2, 3, 4]
+imprima(intervalo(2, 7)) # Retorna [2, 3, 4, 5, 6]
+imprima(intervalo(1, 10, 2)) # Retorna [1, 3, 5, 7, 9]
+```
+
+## Utilidades gerais
 
 ### `tamanho(objeto)`
 
@@ -139,15 +290,4 @@ imprima(tamanho(vetor)) # Retorna o comprimento do vetor: 3
 
 palavra = "pitugues"
 imprima(tamanho(palavra)) # Retorna o comprimento do texto: 8
-```
-
-### `algum(vetor, funcaoPesquisa)`
-
-Retorna `verdadeiro` quando pelo menos um elemento do vetor satisfaz a função recebida. Se nenhum elemento passar no teste, retorna `falso`.
-
-```python
-numeros = [1, 2, 3, 4, 5]
-temPar = algum(numeros, funcao(n): n % 2 == 0)
-
-imprima(temPar) # Retorna verdadeiro
 ```
