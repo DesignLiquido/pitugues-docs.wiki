@@ -263,22 +263,38 @@ numero_inteiro = 3
 numero_flutuante = 8.5
 ```
 
-Normalmente, números carregam o tipo `número`, mas podem carregar também o tipo `inteiro `quando convertidos explicitamente para inteiro. O tipo `inteiro `é um subtipo de `número`.
+Normalmente, números carregam o tipo `número`, mas podem carregar também o tipo `inteiro` quando convertidos explicitamente para inteiro. O tipo `inteiro` é um subtipo de `número`.
 
 ### Métodos de número
 
-#### `arredondarParaBaixo()`
+#### `absoluto()`
+Retorna a versão absoluta de um número, ou seja, seu valor sem sinal.
+
+```python
+valor = -5
+imprima(valor.absoluto()) # 5
+```
+
+#### `arredondar_para_baixo()`
 
 ```python
 valor = 5.7
-imprima(valor.arredondarParaBaixo()) # 5
+imprima(valor.arredondar_para_baixo()) # 5
 ```
 
-#### `arredondarParaCima()`
+#### `arredondar_para_cima()`
 
 ```python
 valor = 2.5
-imprima(valor.arredondarParaCima()) # 3
+imprima(valor.arredondar_para_cima()) # 3
+```
+
+#### `formatar()`
+Formata um número para o padrão brasileiro, com separador de milhar e vírgula como separador decimal.
+
+```python
+valor = 2.5
+imprima(valor.formatar()) # 2,50
 ```
 
 ## Lógico
