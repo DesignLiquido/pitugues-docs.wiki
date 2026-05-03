@@ -88,22 +88,22 @@ Todos os métodos de texto podem ser acessados colocando um ponto ao final da va
 #### `aparar()`
 
 ```python
-t = "   meu texto com espaços no início e no fim       "`
-imprima("|" + t.aparar() + "|") # "|meu texto com espaços no início e no fim|"
+txt = "   meu texto com espaços no início e no fim       "`
+imprima("|" + txt.aparar() + "|") # "|meu texto com espaços no início e no fim|"
 ```
 
-#### `apararFim()`
+#### `aparar_fim()`
 
 ```python
-t = "   meu texto com espaços no início e no fim       "
-imprima("|" + t.apararFim() + "|") # "|   meu texto com espaços no início e no fim|"
+txt = "   meu texto com espaços no início e no fim       "
+imprima("|" + txt.aparar_fim() + "|") # "|   meu texto com espaços no início e no fim|"
 ```
 
-#### `apararInicio()`
+#### `aparar_inicio()`
 
 ```python
-t = "   meu texto com espaços no início e no fim       "
-imprima("|" + t.apararInicio() + "|") # "|meu texto com espaços no início e no fim       |"
+txt = "   meu texto com espaços no início e no fim       "
+imprima("|" + txt.aparar_inicio() + "|") # "|meu texto com espaços no início e no fim       |"
 ```
 
 #### `concatenar()`
@@ -117,25 +117,59 @@ imprima(t1.concatenar(t2)) # "umdois três"
 #### `dividir()`
 
 ```python
-t = "um dois três"
-imprima(t.dividir(' ')) # ['um','dois','três']
+txt = "um dois três"
+imprima(txt.dividir(' ')) # ['um','dois','três']
 ```
 
 #### `fatiar()`
 
 ```python
-t = "Um dois três quatro"
-imprima(t.fatiar(3, 7)) # "dois"
-imprima(t.fatiar(8, 12)) # "três"
-imprima(t.fatiar(8)) # "três quatro", ou seja, seleciona tudo da posição 8 até o final do texto.
+txt = "Um dois três quatro"
+imprima(txt.fatiar(3, 7)) # "dois"
+imprima(txt.fatiar(8, 12)) # "três"
+imprima(txt.fatiar(8)) # "três quatro", ou seja, seleciona tudo da posição 8 até o final do texto.
+```
+
+#### `encontrar(subtexto, indiceInicio)`
+Retorna o índice da primeira ocorrência do subtexto. Se não encontrar, retorna -1. O parâmetro `indiceInicio` pode ser usado para começar a busca em uma posição específica.
+
+```python
+txt = "um dois três"
+
+imprima(txt.encontrar("dois"))    # 3
+imprima(txt.encontrar("quatro"))  # -1
+imprima(txt.encontrar("dois", 4)) # -1
+```
+
+#### `encontrar_ultimo(subtexto, indiceInicio)`
+Retorna o índice da **última ocorrência** de um subtexto dentro do texto. Retorna **-1** caso o subtexto não seja encontrado. O parâmetro `indiceInicio` pode ser usado para começar a busca em uma posição específica.
+
+```python
+txt = "Mi casa, su casa."
+
+imprima(txt.encontrar_ultimo("casa"))        # 12
+imprima(txt.encontrar_ultimo("Mi"))          # 0
+imprima(txt.encontrar_ultimo("nada"))        # -1
+imprima(txt.encontrar_ultimo("casa", 10))    # 3
+imprima(txt.encontrar_ultimo("casa", 2))     # -1
+```
+
+#### `formatar(...elementos)`
+Formata valores com base em máscara de texto.
+
+```python
+imprima("{:.2f}".formatar(1.2345))           # "1.23"
+imprima("{:05}".formatar(42))                # "00042"
+imprima("{:x}".formatar(255))                # "ff"
+imprima("{:b}".formatar(5))                  # "101"
 ```
 
 #### `inclui()`
 
 ```python
-t = "um dois três"
-imprima(t.inclui("dois")) # verdadeiro
-imprima(t.inclui("quatro")) # falso`
+txt = "um dois três"
+imprima(txt.inclui("dois")) # verdadeiro
+imprima(txt.inclui("quatro")) # falso`
 ```
 
 #### `inverter()`
@@ -148,29 +182,76 @@ imprima(texto.inverter()) # Deve retornar: oditrevni otxeT
 #### `maiusculo()`
 
 ```python
-t = "tudo em minúsculo"
-imprima(t.maiusculo()) # Imprimirá "TUDO EM MINÚSCULO"
+txt = "tudo em minúsculo"
+imprima(txt.maiusculo()) # Imprimirá "TUDO EM MINÚSCULO"
 ```
 
 #### `minusculo()`
 
 ```python
-t = "TUDO EM MAIÚSCULO"
-imprima(t.minusculo()) # Imprimirá "tudo em maiúsculo"
+txt = "TUDO EM MAIÚSCULO"
+imprima(txt.minusculo()) # Imprimirá "tudo em maiúsculo"
+```
+
+#### `particao(separador)` / `partição(separador)`
+Divide o texto na primeira ocorrência do separador e retorna uma tupla com: o que vem antes, o separador e o que vem depois.
+
+```python
+txt = "Mi casa, su casa."
+imprima(txt.particao(", "))    # ("Mi casa", ", ", "su casa.")
+imprima(txt.partição(","))     # ("Mi casa", ",", " su casa.")
 ```
 
 #### `substituir()`
 
 ```python
-t = "Eu gosto de caju"
-imprima(t.substituir("caju", "graviola")) # Resultado será "Eu gosto de graviola"
+txt = "Eu gosto de caju"
+imprima(txt.substituir("caju", "graviola")) # Resultado será "Eu gosto de graviola"
 ```
 
 #### `subtexto()`
 
 ```python
-t = "Eu gosto de caju e de graviola"
-imprima(t.subtexto(3, 16)) # Resultado será "gosto de caju"
+txt = "Eu gosto de caju e de graviola"
+imprima(txt.subtexto(3, 16)) # Resultado será "gosto de caju"
+```
+
+#### `tamanho()`
+Retorna o comprimento (número de caracteres) do texto.
+
+```python
+txt = "Um dois três quatro"
+imprima(txt.tamanho())   # 19
+```
+
+#### `termina_com(sufixo)`
+Verifica se um texto termina com o sufixo especificado.
+
+```python
+mensagem = "Olá, bem-vindo ao meu mundo."
+imprima(mensagem.termina_com("."))           # verdadeiro
+imprima(mensagem.termina_com("mundo"))       # falso
+imprima(mensagem.termina_com("mundo."))      # verdadeiro
+```
+
+#### `tudo_maiusculo()`
+Retorna `verdadeiro` se todos os caracteres alfabéticos estão em maiúsculo.
+
+```python
+t1 = "TUDO EM MAIÚSCULO"
+t2 = "Tudo em Maiúsculo"
+imprima(t1.tudo_maiusculo())   # verdadeiro
+imprima(t2.tudo_maiusculo())   # falso
+```
+
+#### `tudo_minusculo()`
+Retorna `verdadeiro` se todos os caracteres alfabéticos estão em minúsculo.
+
+```python
+t1 = "tudo em minúsculo"
+t2 = "Tudo em Minúsculo"
+imprima(t1.tudo_minusculo())   # verdadeiro
+imprima(t2.tudo_minusculo())   # falso
 ```
 
 ## Número
@@ -238,14 +319,14 @@ Caso uma nova posição no vetor seja maior que o tamanho, todas as posições e
 
 ```python
 vetor = [1, "2"]
-vetor[3] = 3`
+vetor[3] = 3
 escreva(vetor) # retorna [1, '2', null, 3]
 ```
 
 O índice usado para acessar um elemento de um vetor pode ser número inteiro zero, positivo ou negativo. Se for zero ou positivo, a posição a ser acessada conta a partir do primeiro elemento do vetor. Caso seja negativo, a posição a ser acessada conta a partir do último elemento do vetor.
 
 ```python
-texto = "abc"`
+texto = "abc"
 texto2 = 'abc'
 
 imprima("abc"[0]) # Retorna a
@@ -310,7 +391,7 @@ imprima(v.inverter()) # Retorna os valores invertidos: [3, 2, 1]
 v = [1, 2, 3]
 imprima(v.juntar(':'))
 ```
-#### mapear()
+#### `mapear()`
 Percorre um vetor executando uma função para cada item desse mesmo vetor.
 
 ```python
