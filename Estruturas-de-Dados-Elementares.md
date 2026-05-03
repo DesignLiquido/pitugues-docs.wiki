@@ -4,9 +4,9 @@ Variáveis podem ter seus valores alterados a qualquer momento do código e, ass
 Declaração de variável:
 
 ```python
-a = "1
+a = "1"
 a = "2"
-imprima(a); # Escreve 2 na saída
+imprima(a) # Escreve 2 na saída
 ```
 # Atribuição múltipla
 
@@ -14,7 +14,7 @@ Pituguês suporta atribuição múltipla de variáveis, ou seja, várias variáv
 
 ```python
 g, h, i = 10, "Olá Mundo", 15
-imprima(g, h, i); # Escreve na saída -> 10 Olá Mundo 15
+imprima(g, h, i) # Escreve na saída -> 10 Olá Mundo 15
 ```
 
 A quantidade de identificadores a esquerda tem que ser igual a quantidade de valores à direita, caso contrário é gerado erro na declaração das variáveis.
