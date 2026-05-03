@@ -500,8 +500,10 @@ imprima(dicionario['chave']) # Retorna 'valor'
 dicionario['chave'] = 2
 ```
 ### Métodos de dicionário
-#### chaves()
-Retorna apenas as chaves existentes no dicionário"
+
+#### `chaves()`
+Retorna apenas as chaves existentes no dicionário.
+
 ```python
 dicionario = {
     'chave1':'valor1', 
@@ -509,10 +511,12 @@ dicionario = {
     'chave3':'valor3'
     }
 
-imprima(dicionario.chaves())
+imprima(dicionario.chaves()) # Retorna ['chave1', 'chave2', 'chave3']
 ```
-#### contem() ou contém()
-Verifica a existência de uma chave ao retornar `verdadeiro` ou `falso`
+
+#### `contem()` ou `contém()`
+Verifica a existência de uma chave ao retornar `verdadeiro` ou `falso`.
+
 ```python
 dicionario = {
     'chave1':'valor1', 
@@ -524,8 +528,21 @@ imprima(dicionario.contem('chave1')) # Retorna 'verdadeiro'
 imprima(dicionario.contém('chave4')) # Retorna 'falso'
 ```
 
-#### remover()
+#### `itens()`
+Retorna um vetor contendo pares `[chave, valor]` de um dicionário.
+
+```python
+dicionario = {
+    'chave1':'valor1', 
+    'chave2':'valor2'
+    }
+
+imprima(dicionario.itens()) # Retorna [['chave1', 'valor1'], ['chave2', 'valor2']]
+```
+
+#### `remover()`
 Remove a chave indicada:
+
 ```python
 dicionario = {
     'chave1':'valor1', 
@@ -535,10 +552,12 @@ dicionario = {
 
 dicionario.remover('chave1')
 
-imprima(dicionario) # Retorna o dicionário sem a `chave1` e seu referidos valores
+imprima(dicionario) # Retorna {"chave2":"valor2","chave3":"valor3"}
 ```
-#### valores()
+
+#### `valores()`
 Retorna apenas os valores contidos em cada chave do dicionário:
+
 ```python
 dicionario = {
     'chave1':'valor1', 
@@ -546,7 +565,7 @@ dicionario = {
     'chave3':'valor3'
     }
 
-imprima(dicionario.valores())
+imprima(dicionario.valores()) # Retorna ['valor1', 'valor2', 'valor3']
 ```
 
 ## Nulo
