@@ -1,4 +1,5 @@
 # Variáveis
+
 Variáveis podem ter seus valores alterados a qualquer momento do código e, assim como a Python, o Pituguês possui inferência de tipo.
 
 Declaração de variável:
@@ -8,6 +9,7 @@ a = "1"
 a = "2"
 imprima(a) # Escreve 2 na saída
 ```
+
 # Atribuição múltipla
 
 Pituguês suporta atribuição múltipla de variáveis, ou seja, várias variáveis podem ser declaradas na mesma linha:
@@ -27,14 +29,15 @@ Literais são todas e quaisquer construções que representam valores fixos no c
 
 Pituguês trabalha com os seguintes tipos de dados:
 
-* Texto
-* Número
-* Nulo
-* Lógico, Binário ou Booleano
-* Vetor
-* Dicionário
+- Texto
+- Número
+- Nulo
+- Lógico, Binário ou Booleano
+- Vetor
+- Dicionário
 
-## Texto 
+## Texto
+
 Variáveis do tipo texto são expressas com `" "` ou `' '`.
 
 ```python
@@ -45,14 +48,16 @@ texto2 = 'abc'
 Por definição, variáveis e literais do tipo texto são vetores, ou seja, podem ter seus elementos acessados por um índice, que pode ser positivo ou negativo. Se positivo, a busca pelo valor é feita da esquerda para a direita (do primeiro elemento até o último). Se negativo, a busca é feita da direita para a esquerda (do último elemento até o primeiro):
 
 ```python
-escreva("abc"[0]) # a
-escreva(texto[-1]) # c
+imprima("abc"[0]) # a
+imprima(texto[-1]) # c
 ```
 
 Caso a posição não exista, a linguagem devolverá um erro de execução.
 
 ## Concatenação de texto
-É permitido concatecar textos em Pituguês usando os operadors `+` e/ou `,`:
+
+É permitido concatenar textos em Pituguês usando os operadors `+` e/ou `,`:
+
 ```python
 x = "Pituguês "
 y = "é "
@@ -69,8 +74,7 @@ imprima(x , y , z) # Retornará "Pituguês é demais!"
 
 Obs.: embora ambas as formas retornem um resultado semelhante, quando usado a `,`, o espaçamento entre os textos é inferido; quando usado o `+`, precisamos incluir o espaçamento no texto.
 
-
-## Interpolação de texto 
+## Interpolação de texto
 
 Pituguês suporta interpolação de texto a partir do método `f-strings`.
 
@@ -106,6 +110,25 @@ txt = "   meu texto com espaços no início e no fim       "
 imprima("|" + txt.aparar_inicio() + "|") # "|meu texto com espaços no início e no fim       |"
 ```
 
+#### `capitalizar()`
+
+Transforma a primeira letra do texto em maiúscula e o restante em minúscula.
+
+```python
+t = "oLa mUnDo"
+imprima(t.capitalizar()) # "Ola mundo"
+```
+
+#### `comeca_com(prefixo)`
+
+Verifica se um texto começa com o prefixo especificado.
+
+```python
+mensagem = "Olá, bem-vindo ao meu mundo."
+imprima(mensagem.comeca_com("Olá"))    # verdadeiro
+imprima(mensagem.comeca_com("mundo"))  # falso
+```
+
 #### `concatenar()`
 
 ```python
@@ -131,6 +154,7 @@ imprima(txt.fatiar(8)) # "três quatro", ou seja, seleciona tudo da posição 8 
 ```
 
 #### `encontrar(subtexto, indiceInicio)`
+
 Retorna o índice da primeira ocorrência do subtexto. Se não encontrar, retorna -1. O parâmetro `indiceInicio` pode ser usado para começar a busca em uma posição específica.
 
 ```python
@@ -142,6 +166,7 @@ imprima(txt.encontrar("dois", 4)) # -1
 ```
 
 #### `encontrar_ultimo(subtexto, indiceInicio)`
+
 Retorna o índice da **última ocorrência** de um subtexto dentro do texto. Retorna **-1** caso o subtexto não seja encontrado. O parâmetro `indiceInicio` pode ser usado para começar a busca em uma posição específica.
 
 ```python
@@ -155,6 +180,7 @@ imprima(txt.encontrar_ultimo("casa", 2))     # -1
 ```
 
 #### `formatar(...elementos)`
+
 Formata valores com base em máscara de texto.
 
 ```python
@@ -169,14 +195,7 @@ imprima("{:b}".formatar(5))                  # "101"
 ```python
 txt = "um dois três"
 imprima(txt.inclui("dois")) # verdadeiro
-imprima(txt.inclui("quatro")) # falso`
-```
-
-#### `inverter()`
-
-```python
-texto = "Texto invertido"
-imprima(texto.inverter()) # Deve retornar: oditrevni otxeT
+imprima(txt.inclui("quatro")) # falso
 ```
 
 #### `maiusculo()`
@@ -194,6 +213,7 @@ imprima(txt.minusculo()) # Imprimirá "tudo em maiúsculo"
 ```
 
 #### `particao(separador)` / `partição(separador)`
+
 Divide o texto na primeira ocorrência do separador e retorna uma tupla com: o que vem antes, o separador e o que vem depois.
 
 ```python
@@ -209,14 +229,17 @@ txt = "Eu gosto de caju"
 imprima(txt.substituir("caju", "graviola")) # Resultado será "Eu gosto de graviola"
 ```
 
-#### `subtexto()`
+#### `substituir_tudo()`
+
+Substitui **todas** as ocorrências do primeiro parâmetro pelo segundo (o `substituir()` substitui apenas a primeira).
 
 ```python
-txt = "Eu gosto de caju e de graviola"
-imprima(txt.subtexto(3, 16)) # Resultado será "gosto de caju"
+txt = "O rato roeu a roupa do rei de roma"
+imprima(txt.substituir_tudo("r", "p")) # "O pato poeu a poupa do pei de poma"
 ```
 
 #### `tamanho()`
+
 Retorna o comprimento (número de caracteres) do texto.
 
 ```python
@@ -225,6 +248,7 @@ imprima(txt.tamanho())   # 19
 ```
 
 #### `termina_com(sufixo)`
+
 Verifica se um texto termina com o sufixo especificado.
 
 ```python
@@ -235,6 +259,7 @@ imprima(mensagem.termina_com("mundo."))      # verdadeiro
 ```
 
 #### `tudo_maiusculo()`
+
 Retorna `verdadeiro` se todos os caracteres alfabéticos estão em maiúsculo.
 
 ```python
@@ -245,6 +270,7 @@ imprima(t2.tudo_maiusculo())   # falso
 ```
 
 #### `tudo_minusculo()`
+
 Retorna `verdadeiro` se todos os caracteres alfabéticos estão em minúsculo.
 
 ```python
@@ -268,11 +294,24 @@ Normalmente, números carregam o tipo `número`, mas podem carregar também o ti
 ### Métodos de número
 
 #### `absoluto()`
+
 Retorna a versão absoluta de um número, ou seja, seu valor sem sinal.
 
 ```python
 valor = -5
 imprima(valor.absoluto()) # 5
+```
+
+#### `arredondar(casasDecimais?)`
+
+Arredonda um número para o inteiro mais próximo. Se `casasDecimais` for fornecido, arredonda para aquela quantidade de casas decimais.
+
+```python
+n = 2.4
+imprima(n.arredondar()) # 2
+
+x = 2.468
+imprima(x.arredondar(2)) # 2.47
 ```
 
 #### `arredondar_para_baixo()`
@@ -290,11 +329,30 @@ imprima(valor.arredondar_para_cima()) # 3
 ```
 
 #### `formatar()`
+
 Formata um número para o padrão brasileiro, com separador de milhar e vírgula como separador decimal.
 
 ```python
 valor = 2.5
 imprima(valor.formatar()) # 2,50
+```
+
+#### `raiz_quadrada()`
+
+Calcula e retorna a raiz quadrada de um número.
+
+```python
+n = 25
+imprima(n.raiz_quadrada()) # 5
+```
+
+#### `truncar()`
+
+Retorna a parte inteira de um número, descartando as casas decimais sem arredondar.
+
+```python
+n = 2.99
+imprima(n.truncar()) # 2
 ```
 
 ## Lógico
@@ -336,17 +394,16 @@ Caso uma nova posição no vetor seja maior que o tamanho, todas as posições e
 ```python
 vetor = [1, "2"]
 vetor[3] = 3
-escreva(vetor) # retorna [1, '2', null, 3]
+imprima(vetor) # retorna [1, '2', null, 3]
 ```
 
 O índice usado para acessar um elemento de um vetor pode ser número inteiro zero, positivo ou negativo. Se for zero ou positivo, a posição a ser acessada conta a partir do primeiro elemento do vetor. Caso seja negativo, a posição a ser acessada conta a partir do último elemento do vetor.
 
 ```python
-texto = "abc"
-texto2 = 'abc'
+v = [10, 20, 30]
 
-imprima("abc"[0]) # Retorna a
-imprima(texto[-1]) # Retorna c
+imprima(v[0])  # 10
+imprima(v[-1]) # 30
 ```
 
 ### Métodos de vetor
@@ -361,21 +418,34 @@ v.adicionar(3)
 imprima(v) # Adiciona ao vetor os valores: [7, 5, 3]
 ```
 
+#### `clonar()`
+
+Cria e retorna uma cópia independente do vetor original. Útil quando é necessário modificar uma lista sem alterar a variável original.
+
+```python
+v1 = [1, 2, 3]
+v2 = v1.clonar()
+v2.adicionar(4)
+
+imprima(v1) # [1, 2, 3]
+imprima(v2) # [1, 2, 3, 4]
+```
+
 #### `concatenar()`
 
 ```python
 v = [7, 5, 3]
-escreva(v.concatenar([1, 2, 4])) # Resultado do vetor [7, 5, 3, 1, 2, 4]
+imprima(v.concatenar([1, 2, 4])) # Resultado do vetor [7, 5, 3, 1, 2, 4]
 ```
 
-#### `empilhar()`
+#### `estender(iteravel)`
+
+Adiciona todos os elementos de um vetor ou as chaves de um dicionário ao final do vetor atual.
 
 ```python
-v = []
-v.empilhar(7)
-v.empilhar(5)
-v.empilhar(3)
-imprima(v) # Resultado do vetor [7, 5, 3]
+v = [1, 2, 3]
+v.estender([4, 5])
+imprima(v) # [1, 2, 3, 4, 5]
 ```
 
 #### `fatiar()`
@@ -386,38 +456,50 @@ imprima(v.fatiar(2, 4)) # Retorna os valores entre os índices 2 e 4: "[3, 4]"
 imprima(v.fatiar(2)) # Retorna os valore a partir do índice 2: "[3, 4, 5]"
 ```
 
-#### `inclui()`
+#### `contem()` ou `contém()`
 
 ```python
 v = [1, 2, 3]
-imprima(v.inclui(2)) # Retorna o valor lógico 'verdadeiro'
-imprima(v.inclui(4)) # Retorna o valor lógico 'falso'
+imprima(v.contem(2))  # Retorna o valor lógico 'verdadeiro'
+imprima(v.contém(4))  # Retorna o valor lógico 'falso'
 ```
 
-#### `inverter()`
+#### `indice(elemento)`
+
+Retorna a posição (índice) da primeira ocorrência do elemento no vetor. Retorna `-1` se o elemento não for encontrado.
+
+```python
+v = ["maçã", "banana", "uva"]
+imprima(v.indice("banana")) # 1
+imprima(v.indice("abacaxi")) # -1
+```
+
+#### `inserir(indice, elemento)`
+
+Insere um elemento em uma posição específica do vetor, deslocando os demais para a direita.
+
+```python
+v = [1, 2, 4, 5]
+v.inserir(2, 3)
+imprima(v) # [1, 2, 3, 4, 5]
+```
+
+#### `limpar()`
+
+Remove todos os elementos do vetor, deixando-o vazio.
 
 ```python
 v = [1, 2, 3]
-imprima(v.inverter()) # Retorna os valores invertidos: [3, 2, 1]
+v.limpar()
+imprima(v) # []
 ```
 
 #### `juntar()`
 
 ```python
 v = [1, 2, 3]
-imprima(v.juntar(':'))
+imprima(v.juntar(':')) # "1:2:3"
 ```
-#### `mapear()`
-Percorre um vetor executando uma função para cada item desse mesmo vetor.
-
-```python
-vetor = [1, 2, 3]
-
-fn = funcao(valor):
-            retorna valor * 2
-
-imprima(mapear(vetor,fn)) # Retorna um vetor com os resultados: [2, 4, 6]
-``` 
 
 #### `ordenar()`
 
@@ -440,8 +522,8 @@ imprima(v.ordenar()) # Resultado: ["a", "aaa", "aba", "abb", "abc"]
 ```python
 numeros = [4, 2, 12, 8]
 numeros.ordenar(
-    `funcao(a, b):
-        `retorna b - a
+    funcao(a, b):
+        retorna b - a
 )
 imprima(numeros) # Resultado: [12, 8, 4, 2]
 ```
@@ -453,18 +535,28 @@ vetor = [1, 2, 3]
 imprima(vetor.remover(2)) # Retorna [1, 3]
 ```
 
-#### `removerPrimeiro()`
+#### `remover_primeiro()`
 
 ```python
 vetor = [1, 2, 3]
-imprima(vetor.removerPrimeiro()) # Retorna o valor: 1
+imprima(vetor.remover_primeiro()) # Retorna o valor: 1
 ```
 
-#### `removerUltimo()`
+#### `remover_todos(elemento)`
+
+Remove todas as ocorrências de um elemento específico dentro do vetor.
+
+```python
+v = [1, 2, 3, 2, 4, 2]
+v.remover_todos(2)
+imprima(v) # [1, 3, 4]
+```
+
+#### `remover_ultimo()`
 
 ```python
 vetor = [1, 2, 3]
-imprima(vetor.removerUltimo()) # Retorna o valor: 3
+imprima(vetor.remover_ultimo()) # Retorna o valor: 3
 ```
 
 #### `somar()`
@@ -483,7 +575,8 @@ imprima(vetor.tamanho()) # Retorna o comprimento do vetor: 3
 ```
 
 ## Dicionário
-Dicionários são estruturas que contêm uma chave de identificação única e um valor associado a ela: não existem dois elementos distintos em um dicionário com a mesma chave, mas duas chaves diferentes podem ter um mesmo valor. 
+
+Dicionários são estruturas que contêm uma chave de identificação única e um valor associado a ela: não existem dois elementos distintos em um dicionário com a mesma chave, mas duas chaves diferentes podem ter um mesmo valor.
 
 ```python
 dicionario = {'chave':'valor'}
@@ -496,17 +589,20 @@ imprima(dicionario['chave']) # Retorna 'valor'
 ```
 
 É possível alterar o valor referente a uma chave:
+
 ```python
 dicionario['chave'] = 2
 ```
+
 ### Métodos de dicionário
 
 #### `chaves()`
+
 Retorna apenas as chaves existentes no dicionário.
 
 ```python
 dicionario = {
-    'chave1':'valor1', 
+    'chave1':'valor1',
     'chave2':'valor2',
     'chave3':'valor3'
     }
@@ -515,11 +611,12 @@ imprima(dicionario.chaves()) # Retorna ['chave1', 'chave2', 'chave3']
 ```
 
 #### `contem()` ou `contém()`
+
 Verifica a existência de uma chave ao retornar `verdadeiro` ou `falso`.
 
 ```python
 dicionario = {
-    'chave1':'valor1', 
+    'chave1':'valor1',
     'chave2':'valor2',
     'chave3':'valor3'
     }
@@ -529,23 +626,67 @@ imprima(dicionario.contém('chave4')) # Retorna 'falso'
 ```
 
 #### `itens()`
+
 Retorna um vetor contendo pares `[chave, valor]` de um dicionário.
 
 ```python
 dicionario = {
-    'chave1':'valor1', 
+    'chave1':'valor1',
     'chave2':'valor2'
     }
 
 imprima(dicionario.itens()) # Retorna [['chave1', 'valor1'], ['chave2', 'valor2']]
 ```
 
+#### `limpar()`
+
+Remove todas as entradas do dicionário, deixando-o vazio.
+
+```python
+d = {'chave1': 'valor1', 'chave2': 'valor2'}
+d.limpar()
+imprima(d) # {}
+```
+
+#### `mesclar(outro)`
+
+Copia todas as entradas do dicionário passado como parâmetro para o dicionário atual. Em caso de chaves duplicadas, os valores do parâmetro sobrescrevem os originais.
+
+```python
+d = {'chave1': 'valor1', 'chave2': 'valor2'}
+d.mesclar({'chave2': 'novo', 'chave3': 'valor3'})
+imprima(d) # {'chave1': 'valor1', 'chave2': 'novo', 'chave3': 'valor3'}
+```
+
+#### `obter(chave, padrao?)`
+
+Retorna o valor associado à chave. Se a chave não existir, retorna o valor padrão (ou `nulo` se nenhum padrão for fornecido).
+
+```python
+d = {'chave1': 'valor1', 'chave2': 'valor2'}
+imprima(d.obter('chave1', 0)) # valor1
+imprima(d.obter('chave9', 0)) # 0
+imprima(d.obter('chave9'))    # nulo
+```
+
+#### `popular(chave, padrao)`
+
+Se a chave não existir no dicionário, insere-a com o valor padrão. Retorna o valor atual da chave.
+
+```python
+d = {'chave1': 'valor1'}
+imprima(d.popular('chave1', 99)) # valor1 (chave já existia)
+imprima(d.popular('chave2', 99)) # 99 (chave foi inserida)
+imprima(d) # {'chave1': 'valor1', 'chave2': 99}
+```
+
 #### `remover()`
+
 Remove a chave indicada:
 
 ```python
 dicionario = {
-    'chave1':'valor1', 
+    'chave1':'valor1',
     'chave2':'valor2',
     'chave3':'valor3'
     }
@@ -556,11 +697,12 @@ imprima(dicionario) # Retorna {"chave2":"valor2","chave3":"valor3"}
 ```
 
 #### `valores()`
+
 Retorna apenas os valores contidos em cada chave do dicionário:
 
 ```python
 dicionario = {
-    'chave1':'valor1', 
+    'chave1':'valor1',
     'chave2':'valor2',
     'chave3':'valor3'
     }
@@ -568,7 +710,29 @@ dicionario = {
 imprima(dicionario.valores()) # Retorna ['valor1', 'valor2', 'valor3']
 ```
 
+## Tupla
+
+Tuplas são estruturas similares a vetores, porém imutáveis. São declaradas com `()` e seus elementos separados por `,`.
+
+```python
+pares = (2, 4, 6, 8, 10)
+imprima(pares[0]) # 2
+```
+
+### Métodos de tupla
+
+#### `juntar(separador?)`
+
+Junta todos os elementos da tupla em um único texto, separados pelo separador fornecido. O separador padrão é vírgula.
+
+```python
+t = ("A", "B", "C")
+imprima(t.juntar("-")) # "A-B-C"
+imprima(t.juntar())    # "A,B,C"
+```
+
 ## Nulo
+
 Estrutura de dados vazia.
 
 ```python
