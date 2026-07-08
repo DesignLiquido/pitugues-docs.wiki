@@ -33,15 +33,6 @@ texto_para_inteiro = "111"
 imprima(111 + inteiro(texto_para_inteiro)) # Resultado: 222
 ```
 
-### `numero(valorParaConverter)`
-
-Converte um número inteiro, ou texto que não apresente letras, em um número, seja ele com parte decimal ou não.
-
-```python
-texto_para_numero = "111"
-imprima(111 + numero(texto_para_numero)) # Resultado: 222
-```
-
 ### `real(numero)`
 
 Converte um número inteiro ou texto, que não apresente letras, em um número de ponto flutuante (ou seja, com parte decimal).
