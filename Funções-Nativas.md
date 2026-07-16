@@ -177,16 +177,6 @@ todosPositivos = todos(numeros)
 imprima(todosPositivos) # Retorna verdadeiro
 ```
 
-### `todos_em_condicao(iteravel, funcaoCondicional)`
-
-Retorna `verdadeiro` se todos os elementos do iterável satisfazem a função recebida. Equivalente a `todos` com uma condição personalizada.
-
-```python
-numeros = [2, 4, 6, 8]
-todosPares = todos_em_condicao(numeros, funcao(n): n % 2 == 0)
-imprima(todosPares) # Retorna verdadeiro
-```
-
 ## Transformação
 
 ### `mapear(vetor, funcaoMapeamento)`
