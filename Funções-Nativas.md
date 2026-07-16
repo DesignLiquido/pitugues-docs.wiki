@@ -177,6 +177,16 @@ todosPositivos = todos(numeros)
 imprima(todosPositivos) # Retorna verdadeiro
 ```
 
+### `contar(iteravel, elemento)`
+Retorna a quantidade de vezes que um elemento aparece em um iterável.
+
+```python
+numeros = [1, 2, 2, 3]
+
+imprima(contar(numeros, 2))
+# Retorna 2
+```
+
 ## Transformação
 
 ### `mapear(vetor, funcaoMapeamento)`
@@ -222,6 +232,43 @@ imprima(ordenar(vetor_nomes))
 vetor_numeros = [1, 2, 6, 7, 3, 4]
 imprima(ordenar(vetor_numeros)) 
 # Saída: [1, 2, 3, 4, 6, 7]
+```
+
+### `combinar(primeiroIteravel, segundoIteravel)`
+
+Combina dois iteráveis em um único vetor de tuplas. Cada tupla contém um elemento do primeiro iterável e o elemento correspondente do segundo. O resultado possui o tamanho do menor iterável.
+
+```python
+numeros = [1, 2]
+letras = ["a", "b"]
+
+resultado = combinar(numeros, letras)
+imprima(resultado)
+
+# Retorna [(1, "a"), (2, "b")]
+```
+
+### `inverter(iteravel)`
+
+Retorna um novo iterável com a ordem dos elementos invertida.
+
+```python
+imprima(inverter([1, 2, 3]))
+# Retorna [3, 2, 1]
+
+imprima(inverter("pitugues"))
+# Retorna "seugutip"
+```
+
+### `unico(iteravel)`
+
+Retorna um novo vetor contendo apenas os elementos únicos do iterável, removendo valores duplicados.
+
+```python
+numeros = [1, 2, 2, 3]
+
+imprima(unico(numeros))
+# Retorna [1, 2, 3]
 ```
 
 ## Iteração
