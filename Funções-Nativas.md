@@ -122,16 +122,6 @@ pares = encontrar(numeros, funcao(n): n % 2 == 0)
 imprima(pares) # Retorna 2
 ```
 
-### `primeiro_em_condicao(vetor, funcaoFiltragem)`
-
-Retorna o primeiro elemento do vetor que satisfaz a função recebida. Se nenhum elemento passar no teste, retorna `nulo`.
-
-```python
-numeros = [1, 2, 3, 4, 5]
-primeiroPar = primeiro_em_condicao(numeros, funcao(n): n % 2 == 0)
-imprima(primeiroPar) # Retorna 2
-```
-
 ### `encontrar_indice(vetor, funcaoPesquisa)`
 Retorna o índice do primeiro elemento do vetor que satisfaz a função recebida. Se nenhum elemento passar no teste, retorna `nulo`.
 
