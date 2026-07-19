@@ -285,6 +285,23 @@ para_cada(nomes, funcao(nome): imprima("Olá, " + nome + "!"))
 # Olá, Carlos!
 ```
 
+### `enumerar(iteravel: iterável, inicio?: número)`
+Retorna um vetor de dicionários contendo o índice e o valor de cada elemento do iterável.
+
+```python
+nomes = ["Ana", "Bruno", "Carlos"]
+
+resultado = enumerar(nomes)
+imprima(resultado)
+
+# Retorna:
+# [
+#   { indice: 0, valor: "Ana" },
+#   { indice: 1, valor: "Bruno" },
+#   { indice: 2, valor: "Carlos" }
+# ]
+```
+
 ## Geração
 
 ### `intervalo(valorInicial, valorFinal?, valorPasso?)`
